@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-11-27T19:57:57Z",
+  "last_analyzed": "2026-11-28T18:27:03Z",
   "quality_score": 4,
-  "assessment": "Same-day digest checks out: all nine posts, links, and figures match live tweets, and the tape-versus-leverage framing is useful, but it stays a narrative scan with little lowcap first/not-first.",
+  "assessment": "Same-day tweets, IDs, figures, and links match live posts, and the brief is tight and useful for the desk, with a few editorial overlays and little early-lowcap action.",
   "flags": [],
   "avg_score": 3.67,
   "history": [
-    {
-      "date": "2026-10-28",
-      "score": 4,
-      "ts": "2026-10-28T19:39:50Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-10-29",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-27",
       "score": 4,
       "ts": "2026-11-27T19:57:57Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-11-28",
+      "score": 4,
+      "ts": "2026-11-28T18:27:03Z",
       "harness": "grok"
     }
   ]
