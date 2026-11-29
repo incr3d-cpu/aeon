@@ -1,42 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-11-28)*
-_Saturday tape is a WLFI unwind — ETH dump plus USD1 depeg to $0.94 — while tokenized stocks and Treasuries keep printing on Solana and Base; ETF desks just set November's record outflow._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-11-29)*
+_Sunday split: tokenized stocks still printing on a closed NYSE, Pons called Robinhood Season while Elysium took the trench feed, and WLFI's unwind picked up an FTX comparison plus a named −91% treasury bag._
 
-*WLFI unwind: ETH dump, USD1 depeg, 50% overnight*
-1. x.com/Cointelegraph — Trump-backed WLFI printed −45% in 24h to $0.023, the first named political token to break on a holiday weekend.
-Likes: 631 | RTs: 65 | Replies: 107
-[View tweet](https://x.com/Cointelegraph/status/2126550720837042643)
+*Tokenized rails still bid on a closed tape*
+1. x.com/solana — Thanksgiving $85M in tokenized stocks while NYSE was closed; Raydium now $9B cumulative, 2.2M holders, SBI+SMFG live onchain.
+Likes: 784 | RTs: 122 | Replies: 187
+[View tweet](https://x.com/solana/status/2127039882094641286)
 
-2. x.com/lookonchain — WLFI strategic reserve sold 10,600 ETH + 1,378 mETH (~$20M) into the crash — the dump is a treasury sale, not just perp liquidations.
-Likes: 443 | RTs: 32 | Replies: 75
-[View tweet](https://x.com/lookonchain/status/2126493856640413993)
+2. x.com/base — Sunday thesis is agentic finance: agents as primary users of the global financial system, Base as the chain for it.
+Likes: 304 | RTs: 33 | Replies: 82
+[View tweet](https://x.com/base/status/2127041225178095903)
 
-3. x.com/lookonchain — USD1 printed $0.94; Jump withdrew 43.26M from exchanges to arb the depeg via BitGo — named MM holding the peg, not abandoning it.
-Likes: 405 | RTs: 48 | Replies: 75
-[View tweet](https://x.com/lookonchain/status/2126579948244869339)
+*WLFI unwind: FTX comps and a named −91% bag*
+3. x.com/StarPlatinum_ — 48h scorecard: $20M ETH sold at a $19.3M loss, 4.99B WLFI backing $21.5M on the CTO's own Dolomite, Justin Sun alleging fraud — calls it the FTX of 2026.
+Likes: 457 | RTs: 80 | Replies: 94
+[View tweet](https://x.com/StarPlatinum_/status/2127099746242154733)
 
-*Tokenized rails still bid while majors bleed*
-4. x.com/solana — Tokenized US Treasuries on Solana 3.5x in a year to $1.88B — the RWA bid is T-bills now, not just $ANT IPO tape.
-Likes: 587 | RTs: 71 | Replies: 141
-[View tweet](https://x.com/solana/status/2126617107576316080)
+4. x.com/lookonchain — WLFI treasury vehicle ALT5 Sigma is sitting on 7.28B tokens bought at $0.20 — unrealized −$1.33B (−91%), just shuffled $61M through BitGo.
+Likes: 302 | RTs: 30 | Replies: 63
+[View tweet](https://x.com/lookonchain/status/2126878883962302555)
 
-5. x.com/base — Weekly recap: 27 more tokenized stocks (PayPal/Reddit/Lululemon), $MSTRc/$SNDKc/$NVDAc each past $1B DEX volume, Aave $30M in stock deposits.
-Likes: 445 | RTs: 79 | Replies: 62
-[View tweet](https://x.com/base/status/2126599133511254486)
+*Robinhood Season call vs Elysium taking the volume*
+5. x.com/ponsdotfamily — Launchpad posted a two-word "Robinhood Season" and the chain treated it as an S2 start gun — 769 likes in three hours.
+Likes: 769 | RTs: 83 | Replies: 149
+[View tweet](https://x.com/ponsdotfamily/status/2127111981211746681)
 
-*ETF bleed vs whales stacking the $60k hold*
-6. x.com/Cointelegraph — Q4 whales added 121,117 BTC through a 29.5% drawdown — the named bid is still there under the ETF tape.
-Likes: 483 | RTs: 56 | Replies: 72
-[View tweet](https://x.com/Cointelegraph/status/2126451119492649007)
+6. x.com/koolkrypto223 — Fades RH as corpo-chain hopium on another Vlad tweet; sizes Elysium/KNTQ as the sequencer-fee asymmetric vs $HOOD.
+Likes: 71 | RTs: 1 | Replies: 14
+[View tweet](https://x.com/koolkrypto223/status/2127137238710624556)
 
-7. x.com/TedPillows — BlackRock IBIT sold $1.34B BTC this week, 2nd-largest weekly outflow since inception — November is the record month.
-Likes: 438 | RTs: 26 | Replies: 73
-[View tweet](https://x.com/TedPillows/status/2126610979224207403)
+7. x.com/tryfomo — FOMO app now showing 50,000 Elysium traders with 2x rewards — the discovery feed has a new default chain.
+Likes: 69 | RTs: 8 | Replies: 16
+[View tweet](https://x.com/tryfomo/status/2127087392263712854)
 
-*Pumpfun still paying small accounts; Aave V4 filling*
-8. x.com/Pumpfun — 1 in 3 callers who made $1k+ this week had under 1k trader followers — callout program still converting small accounts through a dead tape.
-Likes: 544 | RTs: 32 | Replies: 249
-[View tweet](https://x.com/Pumpfun/status/2126423398540812610)
+*Pumpfun ships perps orderbooks*
+8. x.com/Pumpfun — Perps orderbooks went live in-app (mark/mid/spread, 20 levels) with the $1M Open still running through Dec 4.
+Likes: 161 | RTs: 17 | Replies: 76
+[View tweet](https://x.com/Pumpfun/status/2127116724034257103)
 
-9. x.com/Cointelegraph — Aave V4 Core Hub USDC deposits hit an ATH of $107.4M on Ethereum — DeFi demand is parking dollars, not chasing beta.
-Likes: 316 | RTs: 37 | Replies: 58
-[View tweet](https://x.com/Cointelegraph/status/2126496389622366692)
+9. x.com/Schoen_xyz — Says PF app execution finally works on Elysium after it was underperformative through Robinhood season — cross-chain feedback shipped.
+Likes: 59 | RTs: 6 | Replies: 31
+[View tweet](https://x.com/Schoen_xyz/status/2127139474517991767)

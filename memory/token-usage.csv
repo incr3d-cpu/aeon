@@ -109,3 +109,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-28,heartbeat,grok-4.7,49895,8263,162432,0
 2026-11-28,fetch-tweets,grok-4.6,282002,13771,1004672,0
 2026-11-29,heartbeat,grok-4.7,56302,14423,365568,0
+2026-11-29,fetch-tweets,grok-4.6,230654,15030,870528,0
