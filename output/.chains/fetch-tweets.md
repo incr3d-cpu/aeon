@@ -1,42 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-11-29)*
-_Sunday split: tokenized stocks still printing on a closed NYSE, Pons called Robinhood Season while Elysium took the trench feed, and WLFI's unwind picked up an FTX comparison plus a named −91% treasury bag._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-01)*
+_Monday split: HOOD weekend-trading news is being read as Season 2, Elysium is still printing the lowcaps (MONTRA $30M, Hypercore next), and WLFI picked up a Dem probe plus another $9.4M ETH dump._
 
-*Tokenized rails still bid on a closed tape*
-1. x.com/solana — Thanksgiving $85M in tokenized stocks while NYSE was closed; Raydium now $9B cumulative, 2.2M holders, SBI+SMFG live onchain.
-Likes: 784 | RTs: 122 | Replies: 187
-[View tweet](https://x.com/solana/status/2127039882094641286)
+*Weekend tape as Season 2 start gun*
+1. x.com/WatcherGuru — Tradfi headline of the day: HOOD to open weekend stock/ETF trading in Jan 2027. That's the S2 hopium trigger.
+Likes: 1606 | RTs: 163 | Replies: 178
+[View tweet](https://x.com/WatcherGuru/status/2127513768410190137)
 
-2. x.com/base — Sunday thesis is agentic finance: agents as primary users of the global financial system, Base as the chain for it.
-Likes: 304 | RTs: 33 | Replies: 82
-[View tweet](https://x.com/base/status/2127041225178095903)
+2. x.com/vladtenev — First actively-managed ETF stock token on RH Chain, via T. Rowe Price. Ram-logo post is the one that spun $RAM to $400k in the trench recap.
+Likes: 976 | RTs: 87 | Replies: 185
+[View tweet](https://x.com/vladtenev/status/2127442200044937276)
 
-*WLFI unwind: FTX comps and a named −91% bag*
-3. x.com/StarPlatinum_ — 48h scorecard: $20M ETH sold at a $19.3M loss, 4.99B WLFI backing $21.5M on the CTO's own Dolomite, Justin Sun alleging fraud — calls it the FTX of 2026.
-Likes: 457 | RTs: 80 | Replies: 94
-[View tweet](https://x.com/StarPlatinum_/status/2127099746242154733)
+3. x.com/MEADGod — Punches the headline: RH Chain already trades stocks and ETFs 24/7. Weekend tradfi is catching up to the chain.
+Likes: 102 | RTs: 12 | Replies: 20
+[View tweet](https://x.com/MEADGod/status/2127571459770106165)
 
-4. x.com/lookonchain — WLFI treasury vehicle ALT5 Sigma is sitting on 7.28B tokens bought at $0.20 — unrealized −$1.33B (−91%), just shuffled $61M through BitGo.
-Likes: 302 | RTs: 30 | Replies: 63
-[View tweet](https://x.com/lookonchain/status/2126878883962302555)
+*Elysium still printing: MONTRA $30M, Hypercore next*
+4. x.com/spinor_ — Montra founder says the pad is filling with new asset classes — HL privacy, synthetic options, agentic trading, tradeable hooks — not just memes.
+Likes: 198 | RTs: 28 | Replies: 75
+[View tweet](https://x.com/spinor_/status/2127527070821704039)
 
-*Robinhood Season call vs Elysium taking the volume*
-5. x.com/ponsdotfamily — Launchpad posted a two-word "Robinhood Season" and the chain treated it as an S2 start gun — 769 likes in three hours.
-Likes: 769 | RTs: 83 | Replies: 149
-[View tweet](https://x.com/ponsdotfamily/status/2127111981211746681)
+5. x.com/PumpfunEco — Official $30M ATH print on $MONTRA; PF app treating Elysium as a first-class chain.
+Likes: 68 | RTs: 7 | Replies: 13
+[View tweet](https://x.com/PumpfunEco/status/2127552609435210058)
 
-6. x.com/koolkrypto223 — Fades RH as corpo-chain hopium on another Vlad tweet; sizes Elysium/KNTQ as the sequencer-fee asymmetric vs $HOOD.
-Likes: 71 | RTs: 1 | Replies: 14
-[View tweet](https://x.com/koolkrypto223/status/2127137238710624556)
+6. x.com/BigSlimeBoi — Early-Dec Hypercore lets Elysium contracts read and place on Hyperliquid books. Winners graduate AMM → HL spot → own perp; 50% sequencer rev buys KNTQ.
+Likes: 64 | RTs: 11 | Replies: 15
+[View tweet](https://x.com/BigSlimeBoi/status/2127532178774892866)
 
-7. x.com/tryfomo — FOMO app now showing 50,000 Elysium traders with 2x rewards — the discovery feed has a new default chain.
-Likes: 69 | RTs: 8 | Replies: 16
-[View tweet](https://x.com/tryfomo/status/2127087392263712854)
+*Solana revival: revenge memes vs anti-extract pads*
+7. x.com/Pauly1000x — PEPE OG / face of $PORK relaunches $PORK on Solana as his own, no old team. Revenge-season bid to pull ETH meme culture onto SOL.
+Likes: 122 | RTs: 21 | Replies: 57
+[View tweet](https://x.com/Pauly1000x/status/2127553705159631345)
 
-*Pumpfun ships perps orderbooks*
-8. x.com/Pumpfun — Perps orderbooks went live in-app (mark/mid/spread, 20 levels) with the $1M Open still running through Dec 4.
-Likes: 161 | RTs: 17 | Replies: 76
-[View tweet](https://x.com/Pumpfun/status/2127116724034257103)
+8. x.com/stitchdegen — Steady's "flat curve" still left 38.6% clustered at launch. Pad live 3 days, no winner yet, Season 2 AMM teased — anti-extract narrative, PMF unproven.
+Likes: 65 | RTs: 23 | Replies: 44
+[View tweet](https://x.com/stitchdegen/status/2127417214773104922)
 
-9. x.com/Schoen_xyz — Says PF app execution finally works on Elysium after it was underperformative through Robinhood season — cross-chain feedback shipped.
-Likes: 59 | RTs: 6 | Replies: 31
-[View tweet](https://x.com/Schoen_xyz/status/2127139474517991767)
+*WLFI: Dem probe plus another ETH dump*
+9. x.com/WatcherGuru — Democrats expected to investigate Trump-family WLFI after a 69% crash in a week. Political token is now a congressional story.
+Likes: 2686 | RTs: 240 | Replies: 239
+[View tweet](https://x.com/WatcherGuru/status/2127482848726687763)
+
+10. x.com/lookonchain — Follow-up dump: another 5,725 ETH ($9.36M) at $1,636 today, after Saturday's 10.6k ETH sale.
+Likes: 59 | RTs: 5 | Replies: 12
+[View tweet](https://x.com/lookonchain/status/2127575971322859864)

@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-11-29T21:04:16Z",
+  "last_analyzed": "2026-12-01T01:54:22Z",
   "quality_score": 4,
-  "assessment": "Same-day digest checks out: all nine tweet IDs, handles, and core figures match live posts, and the Robinhood-season vs Elysium split is useful for the desk; a few glosses and thin lowcap actionability keep it short of excellent.",
+  "assessment": "Same-day lowcap tape checks out: all ten linked posts, handles, and engagement figures match live tweets, and the HOOD, Elysium, Solana, and WLFI split is usable for the desk, with one soft $RAM $400k gloss.",
   "flags": [],
   "avg_score": 3.67,
   "history": [
-    {
-      "date": "2026-10-30",
-      "score": 4,
-      "ts": "2026-10-30T17:16:54Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-10-31",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-11-29",
       "score": 4,
       "ts": "2026-11-29T21:04:16Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 4,
+      "ts": "2026-12-01T01:54:22Z",
       "harness": "grok"
     }
   ]
