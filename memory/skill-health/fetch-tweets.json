@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-01T01:54:22Z",
-  "quality_score": 4,
-  "assessment": "Same-day lowcap tape checks out: all ten linked posts, handles, and engagement figures match live tweets, and the HOOD, Elysium, Solana, and WLFI split is usable for the desk, with one soft $RAM $400k gloss.",
+  "last_analyzed": "2026-12-01T18:13:25Z",
+  "quality_score": 5,
+  "assessment": "All 10 cited posts, IDs, and figures check out against live tweets from 2026-12-01, and the brief is a sharp, desk-usable split of where the bid is (Elysium), what RH/Base actually shipped, and what is being cashed or extracted.",
   "flags": [],
-  "avg_score": 3.67,
+  "avg_score": 3.7,
   "history": [
-    {
-      "date": "2026-10-31",
-      "score": 4,
-      "ts": "2026-10-31T17:37:01Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-01",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-01",
       "score": 4,
       "ts": "2026-12-01T01:54:22Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 5,
+      "ts": "2026-12-01T18:13:25Z",
       "harness": "grok"
     }
   ]
