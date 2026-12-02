@@ -20,10 +20,10 @@
     "last_quality_score": 4
   },
   "heartbeat": {
-    "last_status": "dispatched",
-    "last_success": "2026-12-01T18:10:06Z",
-    "total_runs": 57,
-    "total_successes": 57,
+    "last_status": "success",
+    "last_success": "2026-12-02T15:06:12Z",
+    "total_runs": 58,
+    "total_successes": 58,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1,
