@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-01)*
-_Afternoon split — Elysium is taking the fresh bid, RH is shipping in-kind stock-token rails, WLFI bounced after clearing Dolomite, and Base posted a 25-item November list while a $VVV whale cashed $13M._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-03)*
+_Quantum FUD dumped majors overnight; Solana posted a Q1 2027 PQ date, RH is still shipping stock-token rails while $STANDARD winds down, and Elysium's pad is printing through a $MONTRA retrace._
 
-*Elysium taking the fresh bid*
-1. x.com/Enter_Elysium — Official print: 3 weeks in, Elysium has already done >27% of HyperEVM's ~226M lifetime txs. Throughput story vs the 2-year parent chain.
-Likes: 91 | RTs: 11 | Replies: 45
-[View tweet](https://x.com/Enter_Elysium/status/2127823922737668528)
+*Solana puts a date on quantum*
+1. x.com/solana — Official PQ date is March 31, 2027, accelerated this week to match NSA guidance; Anza and Firedancer clusters already running since October.
+Likes: 6898 | RTs: 1488 | Replies: 719
+[View tweet](https://x.com/solana/status/2128392754850054634)
 
-2. x.com/iruletrenches — Named RH holder says Texel and tier-S roundtripped; sizes the rotation as fresh liquidity going to Elysium, still holding for RH run 2.0.
-Likes: 61 | RTs: 5 | Replies: 34
-[View tweet](https://x.com/iruletrenches/status/2127817397495386350)
+2. x.com/anza_xyz — Prototype is live: Agave PQ cluster landing txs at ~18,500 TPS; Phase 1 is asset security by Q1 2027, write-up tomorrow.
+Likes: 545 | RTs: 121 | Replies: 42
+[View tweet](https://x.com/anza_xyz/status/2128393766587551945)
 
-*Stock-token rails: in-kind + 23/5*
-3. x.com/RobinhoodCrypto — Alpaca in-kind subscribe/redeem for market makers on Stock Tokens. Print: $159M tokenized value, 185k holders, $21B DEX vol, $1B+ TVL. Morpho now has Longbow agent-credit and Pendle looping on top.
-Likes: 137 | RTs: 15 | Replies: 39
-[View tweet](https://x.com/RobinhoodCrypto/status/2127817905492443285)
+3. x.com/AshCrypto — Bounce print after the FUD: BTC +$4k off $50.8k, ETH +10% off $1,480 once CZ and Saylor said PQ work is already underway.
+Likes: 931 | RTs: 93 | Replies: 109
+[View tweet](https://x.com/AshCrypto/status/2128521792788840551)
 
-4. x.com/Ondo — Nasdaq expanding to 23/5 is being sold as overnight liquidity for Ondo Stocks — tradfi hours moving toward the 24/7 chain tape.
-Likes: 60 | RTs: 9 | Replies: 3
-[View tweet](https://x.com/Ondo/status/2127820681672798318)
+*RH rails ship, $STANDARD folds*
+4. x.com/RobinhoodCrypto — Today's roundup: Anthropic stock token live day-one of the IPO, Alpaca in-kind redemptions on, T. Rowe TTEQ $824k/24h as first active-ETF stock token. TVL $967M.
+Likes: 131 | RTs: 18 | Replies: 49
+[View tweet](https://x.com/RobinhoodCrypto/status/2128529109026213961)
 
-*WLFI: loan cleared, Congress still swinging*
-5. x.com/EleanorTerrett — Sherman invoked the weekend USD1 depeg at today's House hearing to attack stablecoin yield. She notes USD1 recovered from 94c and GENIUS does not ban third-party rewards.
-Likes: 132 | RTs: 25 | Replies: 18
-[View tweet](https://x.com/EleanorTerrett/status/2127798426565738962)
+5. x.com/CryptoKaleo — Still mapping RH cats onto last-cycle SOL dogs ($CASHCAT as BONK) — thesis is native HOOD distribution on the next risk-on, even in a bear.
+Likes: 226 | RTs: 21 | Replies: 91
+[View tweet](https://x.com/CryptoKaleo/status/2128162453657686141)
 
-6. x.com/murtuza_merc — WLFI repaid every token-backed loan, removing the liquidation overhang that crushed it last week. Token jumped ~26% on the print.
-Likes: 110 | RTs: 6 | Replies: 1
-[View tweet](https://x.com/murtuza_merc/status/2127803608691576925)
+6. x.com/standard_rsv — Two months after selling the "onchain central bank of RH," they pause active development, refund Charters, burn 3.5M team fees. Stock-token volume didn't pay the bills.
+Likes: 88 | RTs: 5 | Replies: 64
+[View tweet](https://x.com/standard_rsv/status/2128514488026775738)
 
-7. x.com/DegenerateNews — Dolomite's web app went temporarily offline hours after WLFI yanked all collateral. Funds claimed safe — optics of a forced unwind.
-Likes: 41 | RTs: 11 | Replies: 14
-[View tweet](https://x.com/DegenerateNews/status/2127805222407799209)
+*Elysium pad still printing into the retrace*
+7. x.com/MontraXYZ — Pad print while the token dumps: ~$1M $MONTRA buybacks, $4M to creators/holders, $300M volume, 150k traders, Uniswap-powered.
+Likes: 318 | RTs: 59 | Replies: 75
+[View tweet](https://x.com/MontraXYZ/status/2128504551854510538)
 
-*Base ships a month-list; SOL still extracts*
-8. x.com/base — 25 November launches in one post: PAXG, agent vaults, Aave V4 stock hub, Stripe USDC payouts, ChatGPT-Coinbase. Tokenized stocks + agents is the official month thesis.
-Likes: 520 | RTs: 64 | Replies: 171
-[View tweet](https://x.com/base/status/2127729306369499390)
+8. x.com/wulfcryptox — Trench read: SOL sentiment stabilizing, RH ready to run it back, Elysium "about to produce 100m runners" — first optimistic tape in a while.
+Likes: 81 | RTs: 14 | Replies: 63
+[View tweet](https://x.com/wulfcryptox/status/2128231468891558094)
 
-9. x.com/lookonchain — 10-month dormant whale unstaked 552,781 $VVV ($13.05M), booked +$11.4M, deposited into Coinbase Prime. Virtuals-season bag is being cashed.
-Likes: 233 | RTs: 10 | Replies: 45
-[View tweet](https://x.com/lookonchain/status/2127686598712336858)
+*Base: payments stack plus an AI-inference token*
+9. x.com/base — Polygon Open Money Stack now collects, pays, and settles USDC on Base in one integration — merchant distribution, not a meme.
+Likes: 253 | RTs: 50 | Replies: 56
+[View tweet](https://x.com/base/status/2128495225534640548)
 
-10. x.com/lookonchain — One Solana dev launched 20 tokens in under 2 days, bought most of the supply at launch, dumped, $2M+. The extract machine is still the SOL tape.
-Likes: 234 | RTs: 16 | Replies: 84
-[View tweet](https://x.com/lookonchain/status/2127663377610850804)
+10. x.com/AntSeed — ANTS transfers switched on today; Foundation seeding Uniswap liquidity on Base. Token was onchain since April with transfers off — liquid-inference thesis, not a timed launch.
+Likes: 80 | RTs: 7 | Replies: 16
+[View tweet](https://x.com/AntSeed/status/2128467959396057253)

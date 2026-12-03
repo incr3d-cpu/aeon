@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-01T18:13:25Z",
-  "quality_score": 5,
-  "assessment": "All 10 cited posts, IDs, and figures check out against live tweets from 2026-12-01, and the brief is a sharp, desk-usable split of where the bid is (Elysium), what RH/Base actually shipped, and what is being cashed or extracted.",
+  "last_analyzed": "2026-12-03T17:15:41Z",
+  "quality_score": 4,
+  "assessment": "Same-day lowcap tape is real and usable: all ten tweet IDs, handles, and cited figures match live posts, grouped into Solana PQ, RH/$STANDARD, Elysium, and Base, with only light editorial color and no explicit first/not-first calls.",
   "flags": [],
   "avg_score": 3.7,
   "history": [
-    {
-      "date": "2026-11-01",
-      "score": 4,
-      "ts": "2026-11-01T20:41:38Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-02",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-01",
       "score": 5,
       "ts": "2026-12-01T18:13:25Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-03",
+      "score": 4,
+      "ts": "2026-12-03T17:15:41Z",
       "harness": "grok"
     }
   ]
