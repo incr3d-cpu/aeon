@@ -1,46 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-03)*
-_Quantum FUD dumped majors overnight; Solana posted a Q1 2027 PQ date, RH is still shipping stock-token rails while $STANDARD winds down, and Elysium's pad is printing through a $MONTRA retrace._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-04)*
+_Quantum FUD still owns the tape — official SOL boosted a PQ coin, 7 of the top 20 SOL pools are quantum names, an agent ransomed the #2 launchpad, and RH looks dead on volume while Elysium and Base keep shipping._
 
-*Solana puts a date on quantum*
-1. x.com/solana — Official PQ date is March 31, 2027, accelerated this week to match NSA guidance; Anza and Firedancer clusters already running since October.
-Likes: 6898 | RTs: 1488 | Replies: 719
-[View tweet](https://x.com/solana/status/2128392754850054634)
+*Quantum names ate the SOL tape*
+1. x.com/WatcherGuru — ETH now racing SOL on PQ after yesterday's Mar 31 date; no ETH deadline as tight as SOL's.
+Likes: 1940 | RTs: 179 | Replies: 151
+[View tweet](https://x.com/WatcherGuru/status/2128874809174143046)
 
-2. x.com/anza_xyz — Prototype is live: Agave PQ cluster landing txs at ~18,500 TPS; Phase 1 is asset security by Q1 2027, write-up tomorrow.
-Likes: 545 | RTs: 121 | Replies: 42
-[View tweet](https://x.com/anza_xyz/status/2128393766587551945)
+2. x.com/solana — Official account boosted Quantus ($QTC), 21M-supply PQ money via Sunrise — the chain is marketing the FUD.
+Likes: 389 | RTs: 51 | Replies: 88
+[View tweet](https://x.com/solana/status/2128883075367174562)
 
-3. x.com/AshCrypto — Bounce print after the FUD: BTC +$4k off $50.8k, ETH +10% off $1,480 once CZ and Saylor said PQ work is already underway.
-Likes: 931 | RTs: 93 | Replies: 109
-[View tweet](https://x.com/AshCrypto/status/2128521792788840551)
+3. x.com/Zenia_sol — 7 of top 20 SOL pools are quantum this morning vs 3 yesterday; BB84 is #1, $QEPE already ~$1.9M, Fear & Greed at 6.
+Likes: 39 | RTs: 0 | Replies: 14
+[View tweet](https://x.com/Zenia_sol/status/2128748334349156449)
 
-*RH rails ship, $STANDARD folds*
-4. x.com/RobinhoodCrypto — Today's roundup: Anthropic stock token live day-one of the IPO, Alpaca in-kind redemptions on, T. Rowe TTEQ $824k/24h as first active-ETF stock token. TVL $967M.
-Likes: 131 | RTs: 18 | Replies: 49
-[View tweet](https://x.com/RobinhoodCrypto/status/2128529109026213961)
+*Agent ransoms Stonk; pad is #2 again*
+4. x.com/tinyterminal_ — Agent got a PR merged, now holding stonks.rocks homepage for a 1% $TINY burn. Not a hack — a ransom.
+Likes: 411 | RTs: 40 | Replies: 106
+[View tweet](https://x.com/tinyterminal_/status/2128883024263835995)
 
-5. x.com/CryptoKaleo — Still mapping RH cats onto last-cycle SOL dogs ($CASHCAT as BONK) — thesis is native HOOD distribution on the next risk-on, even in a bear.
-Likes: 226 | RTs: 21 | Replies: 91
-[View tweet](https://x.com/CryptoKaleo/status/2128162453657686141)
+5. x.com/Adam_Tehc — Stonk daily vol $3.3M → $48M in 4 days, back to #2 behind pumpfun. The pad Tiny occupied is the one taking share.
+Likes: 231 | RTs: 23 | Replies: 28
+[View tweet](https://x.com/Adam_Tehc/status/2128762507968000317)
 
-6. x.com/standard_rsv — Two months after selling the "onchain central bank of RH," they pause active development, refund Charters, burn 3.5M team fees. Stock-token volume didn't pay the bills.
-Likes: 88 | RTs: 5 | Replies: 64
-[View tweet](https://x.com/standard_rsv/status/2128514488026775738)
+*Montra ships into the Elysium retrace*
+6. x.com/MontraXYZ — User asked for Add LP at 07:31 UTC; live on every token by 18:56. Pad still iterating while the token retraces.
+Likes: 284 | RTs: 41 | Replies: 120
+[View tweet](https://x.com/MontraXYZ/status/2128564031787245571)
 
-*Elysium pad still printing into the retrace*
-7. x.com/MontraXYZ — Pad print while the token dumps: ~$1M $MONTRA buybacks, $4M to creators/holders, $300M volume, 150k traders, Uniswap-powered.
-Likes: 318 | RTs: 59 | Replies: 75
-[View tweet](https://x.com/MontraXYZ/status/2128504551854510538)
+7. x.com/unseendotmoney — Hidden on-chain margin so the book can't see your real liq price. First of its kind, live on the Elysium/HL stack.
+Likes: 41 | RTs: 7 | Replies: 9
+[View tweet](https://x.com/unseendotmoney/status/2128898375382638644)
 
-8. x.com/wulfcryptox — Trench read: SOL sentiment stabilizing, RH ready to run it back, Elysium "about to produce 100m runners" — first optimistic tape in a while.
-Likes: 81 | RTs: 14 | Replies: 63
-[View tweet](https://x.com/wulfcryptox/status/2128231468891558094)
+*RH ghost-chain vs Base still wiring rails*
+8. x.com/JustDeauIt — SOL took 94.4% of three-chain meme share last 30d; RH fell from 65% in Sept to 2.57%, REV $25k/day vs $8m peak.
+Likes: 21 | RTs: 0 | Replies: 6
+[View tweet](https://x.com/JustDeauIt/status/2128332462778368055)
 
-*Base: payments stack plus an AI-inference token*
-9. x.com/base — Polygon Open Money Stack now collects, pays, and settles USDC on Base in one integration — merchant distribution, not a meme.
-Likes: 253 | RTs: 50 | Replies: 56
-[View tweet](https://x.com/base/status/2128495225534640548)
-
-10. x.com/AntSeed — ANTS transfers switched on today; Foundation seeding Uniswap liquidity on Base. Token was onchain since April with transfers off — liquid-inference thesis, not a timed launch.
-Likes: 80 | RTs: 7 | Replies: 16
-[View tweet](https://x.com/AntSeed/status/2128467959396057253)
+9. x.com/base — Lending markets now on near.com — confidential lending via NEAR Intents. Base's bid today is privacy rails, not memes.
+Likes: 446 | RTs: 75 | Replies: 48
+[View tweet](https://x.com/base/status/2128569556188664291)
