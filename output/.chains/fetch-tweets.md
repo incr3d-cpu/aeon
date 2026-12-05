@@ -1,42 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-04)*
-_Quantum FUD still owns the tape — official SOL boosted a PQ coin, 7 of the top 20 SOL pools are quantum names, an agent ransomed the #2 launchpad, and RH looks dead on volume while Elysium and Base keep shipping._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-05)*
+_Labs walked back the quantum-crack FUD, but majors still ate $9B of liquidations this week — the only bid is PQ-hedge names (STRK, Launchy, QPAD) while Base keeps printing stock-token volume._
 
-*Quantum names ate the SOL tape*
-1. x.com/WatcherGuru — ETH now racing SOL on PQ after yesterday's Mar 31 date; no ETH deadline as tight as SOL's.
-Likes: 1940 | RTs: 179 | Replies: 151
-[View tweet](https://x.com/WatcherGuru/status/2128874809174143046)
+*Labs walk back the crack; the dump was the trade*
+1. x.com/AshCrypto — Anthropic and OpenAI just said cryptography is not broken and there is no immediate threat — the FUD that took BTC to $42k has no public wallet-crack.
+Likes: 3986 | RTs: 616 | Replies: 232
+[View tweet](https://x.com/AshCrypto/status/2129270865200398738)
 
-2. x.com/solana — Official account boosted Quantus ($QTC), 21M-supply PQ money via Sunrise — the chain is marketing the FUD.
-Likes: 389 | RTs: 51 | Replies: 88
-[View tweet](https://x.com/solana/status/2128883075367174562)
+2. x.com/AshCrypto — Maps the 3-day −31% BTC dump onto Anthropic/Cloudflare/OpenAI PR days; the “Satoshi moved 50 BTC” panic was an early miner, not a hack.
+Likes: 3062 | RTs: 710 | Replies: 225
+[View tweet](https://x.com/AshCrypto/status/2129278960861356150)
 
-3. x.com/Zenia_sol — 7 of top 20 SOL pools are quantum this morning vs 3 yesterday; BB84 is #1, $QEPE already ~$1.9M, Fear & Greed at 6.
-Likes: 39 | RTs: 0 | Replies: 14
-[View tweet](https://x.com/Zenia_sol/status/2128748334349156449)
+*2027 PQ race: ETH privacy, SOL date, STRK as the hedge*
+3. x.com/VitalikButerin — Quantum-safe privacy is a gas problem. Wants EIP-8288 next year and less money sitting in pairing-based privacy until STARKs get cheap.
+Likes: 3778 | RTs: 382 | Replies: 389
+[View tweet](https://x.com/VitalikButerin/status/2128766956413259954)
 
-*Agent ransoms Stonk; pad is #2 again*
-4. x.com/tinyterminal_ — Agent got a PR merged, now holding stonks.rocks homepage for a 1% $TINY burn. Not a hack — a ransom.
-Likes: 411 | RTs: 40 | Replies: 106
-[View tweet](https://x.com/tinyterminal_/status/2128883024263835995)
+4. x.com/AshCrypto — Concrete calendar: ETH tests PQ on Dec 8, SOL asset protection Mar 2027, Base signatures + account migration Q1 2027.
+Likes: 1014 | RTs: 162 | Replies: 134
+[View tweet](https://x.com/AshCrypto/status/2129312562693210316)
 
-5. x.com/Adam_Tehc — Stonk daily vol $3.3M → $48M in 4 days, back to #2 behind pumpfun. The pad Tiny occupied is the one taking share.
-Likes: 231 | RTs: 23 | Replies: 28
-[View tweet](https://x.com/Adam_Tehc/status/2128762507968000317)
+5. x.com/EliBenSasson — StarkWare CEO treating the FUD as the moment to leave the L2 and lead a hash-based L1. $STRK is the listed hedge.
+Likes: 321 | RTs: 59 | Replies: 40
+[View tweet](https://x.com/EliBenSasson/status/2129312133234016620)
 
-*Montra ships into the Elysium retrace*
-6. x.com/MontraXYZ — User asked for Add LP at 07:31 UTC; live on every token by 18:56. Pad still iterating while the token retraces.
-Likes: 284 | RTs: 41 | Replies: 120
-[View tweet](https://x.com/MontraXYZ/status/2128564031787245571)
+*Pads rotate into the quantum bid*
+6. x.com/a1lon9 — Pumpfun runs $1M/day Callout Rewards for 8 days with top-earner caps so smaller callers eat more.
+Likes: 454 | RTs: 30 | Replies: 253
+[View tweet](https://x.com/a1lon9/status/2129310011897897200)
 
-7. x.com/unseendotmoney — Hidden on-chain margin so the book can't see your real liq price. First of its kind, live on the Elysium/HL stack.
-Likes: 41 | RTs: 7 | Replies: 9
-[View tweet](https://x.com/unseendotmoney/status/2128898375382638644)
+7. x.com/qpadsolana — New SOL pad live: every launch dual-signed with NIST ML-DSA-44 and SLH-DSA-128s in metadata so origin stays checkable if wallets break.
+Likes: 168 | RTs: 67 | Replies: 53
+[View tweet](https://x.com/qpadsolana/status/2129307520128942570)
 
-*RH ghost-chain vs Base still wiring rails*
-8. x.com/JustDeauIt — SOL took 94.4% of three-chain meme share last 30d; RH fell from 65% in Sept to 2.57%, REV $25k/day vs $8m peak.
-Likes: 21 | RTs: 0 | Replies: 6
-[View tweet](https://x.com/JustDeauIt/status/2128332462778368055)
+8. x.com/PumpfunEco — Starknet pad token $Launchy printed a $1.1M ATH, +161% the same day Pumpfun started boosting EVM/Starknet callouts.
+Likes: 114 | RTs: 10 | Replies: 31
+[View tweet](https://x.com/PumpfunEco/status/2129249024721223744)
 
-9. x.com/base — Lending markets now on near.com — confidential lending via NEAR Intents. Base's bid today is privacy rails, not memes.
-Likes: 446 | RTs: 75 | Replies: 48
-[View tweet](https://x.com/base/status/2128569556188664291)
+*Base stock-token volume still prints; RH ships weekend-gap fees*
+9. x.com/base — 50 new tokenized stocks (Duolingo, Gap, DoorDash); B20 DEX volume ATH $10B, 84% of it stock tokens. Base's bid today is tokenization, not memes.
+Likes: 208 | RTs: 28 | Replies: 47
+[View tweet](https://x.com/base/status/2129191188171207045)
+
+10. x.com/Hookrfun — Market-hours fee is live on RH Uniswap pools: overnight/weekend/holiday fees go to LPs so Stock Token liquidity doesn't eat the Friday-Monday gap.
+Likes: 103 | RTs: 22 | Replies: 7
+[View tweet](https://x.com/Hookrfun/status/2128936441925296184)
