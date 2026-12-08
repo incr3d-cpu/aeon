@@ -1,46 +1,46 @@
 *Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-08)*
-_BTC core names shipped a concrete PQ design tonight while NYT still sells the ECC break — the bid is STRK/Launchy, $ANSEM, and stock tokens stuffed into DeFi._
+_Pumpfun is writing $1M checks under a $10k cap to keep Solana spot alive, while Robinhood ships perps and tokenization moves from wrappers to issuer-sponsored shares._
 
-*BTC PQ design dropped; NYT still selling the break*
-1. x.com/fanquake — Ten Core-adjacent names published a P2MR output with SHRINCS hash signatures and a P-521 leaf a tripwire can kill — secp256k1 is left out of the new type.
-Likes: 538 | RTs: 143 | Replies: 52
-[View tweet](https://x.com/fanquake/status/2130074012592099826)
+*Pumpfun $10k-cap Christmas Comp*
+1. x.com/Pumpfun — $1M for the top 30 spot PnL traders, $10k max so whales cannot buy the board; starts Dec 10 16:00 UTC through Christmas Eve.
+Likes: 729 | RTs: 101 | Replies: 262
+[View tweet](https://x.com/Pumpfun/status/2130354183006249055)
 
-2. x.com/adam3us — Maps SHRINCS onto the fourth signature era (after P2SH, SegWit, Taproot), with a 2028 opt-in ECC deprecation, not a panic patch.
-Likes: 898 | RTs: 116 | Replies: 61
-[View tweet](https://x.com/adam3us/status/2130077343284936933)
+2. x.com/a1lon9 — Frames the $1M as a trench-survival subsidy after "the hardest stretch": Hanukkah $1M/day callouts roll into Christmas, $450k for places 4–30.
+Likes: 423 | RTs: 41 | Replies: 252
+[View tweet](https://x.com/a1lon9/status/2130354808469025017)
 
-3. x.com/Polymarket — NYT still running “Anthropic & OpenAI broke elliptic-curve crypto without a quantum computer” hours after the BTC design landed.
-Likes: 353 | RTs: 50 | Replies: 65
-[View tweet](https://x.com/Polymarket/status/2130096212598804939)
+3. x.com/a1lon9 — 9,200 accounts with under 100 trader followers earned $640k in 7 days — the "only KOLs get paid" claim is what he is killing.
+Likes: 188 | RTs: 16 | Replies: 155
+[View tweet](https://x.com/a1lon9/status/2130398739177357802)
 
-*STRK whale + Starknet-on-Pumpfun is the PQ trade*
-4. x.com/lookonchain — Lido co-founder Konstantin Lomashuk bought 29.8M $STRK ($1.76M) — first named ETH-insider size on the PQ-hedge ticker this week.
-Likes: 431 | RTs: 52 | Replies: 49
-[View tweet](https://x.com/lookonchain/status/2129919170729177124)
+*Robinhood perps vs Pump incentives*
+4. x.com/RobinhoodApp — Crypto perps live 24/7, no expiry — RH is now stocks + memes + perps on one tape.
+Likes: 491 | RTs: 45 | Replies: 127
+[View tweet](https://x.com/RobinhoodApp/status/2130354322508496957)
 
-5. x.com/Starknet — Starknet coins now trade inside Pumpfun from existing USDC, no bridge, and Callout Rewards attached — the PQ L2 is now a social-trading tape.
-Likes: 592 | RTs: 93 | Replies: 102
-[View tweet](https://x.com/Starknet/status/2129991870499688825)
+5. x.com/blknoiz06 — Calls Robinhood "the pump app without the $1M/day incentives" — that is the CT frame for the listing.
+Likes: 334 | RTs: 14 | Replies: 200
+[View tweet](https://x.com/blknoiz06/status/2130361862256746745)
 
-*Ansem runs only $ANSEM; Pumpfun is a perps app*
-6. x.com/blknoiz06 — One day after quitting lowcaps, he will only run $ANSEM back to ATHs and otherwise stay on perps and TA.
-Likes: 601 | RTs: 75 | Replies: 241
-[View tweet](https://x.com/blknoiz06/status/2130022877848130012)
+*Issuer-sponsored stocks + onchain votes*
+6. x.com/The_DTCC — Proxy voting for tokenized stocks with Broadridge, targeting 1H 2027 — the gap vs wrapped-stock notes that carry no rights.
+Likes: 312 | RTs: 60 | Replies: 0
+[View tweet](https://x.com/The_DTCC/status/2129942456242507992)
 
-7. x.com/a1lon9 — Pumpfun’s pitch today is mobile perps (20-order scales, TWAPs out to 7 days) plus boosted perps callout payouts.
-Likes: 214 | RTs: 17 | Replies: 128
-[View tweet](https://x.com/a1lon9/status/2130074040811344192)
+7. x.com/TheBlockCo — Broadridge is the first S&P 500 issuer to tokenize its own common stock 1:1, keeping recordkeeping and voting onchain.
+Likes: 12 | RTs: 3 | Replies: 3
+[View tweet](https://x.com/TheBlockCo/status/2130409598825971916)
 
-*Stock tokens still print: Base DeFi, Solana ATH, RH bounce*
-8. x.com/base — Five tokenized stocks now have more than $1M deposited in Base lending markets — stocks graduated from DEX tape into DeFi collateral.
-Likes: 253 | RTs: 37 | Replies: 67
-[View tweet](https://x.com/base/status/2129952368762433970)
+8. x.com/jessepollak — Inference markets are the second Base bid tonight — agent spend growing beside stock-token volume.
+Likes: 265 | RTs: 33 | Replies: 83
+[View tweet](https://x.com/jessepollak/status/2130295684662460913)
 
-9. x.com/MeteoraEco — Solana tokenized-stock spot printed $898M in November, +120% vs October, a monthly ATH while meme volume is dead.
-Likes: 86 | RTs: 25 | Replies: 22
-[View tweet](https://x.com/MeteoraEco/status/2129956089848353038)
+*Solana rails, Pons v3 pad war*
+9. x.com/solana — 27% of stablecoin transfers ran on Solana in November, up from 16% a year ago — rails thesis while meme volume is dead.
+Likes: 423 | RTs: 56 | Replies: 103
+[View tweet](https://x.com/solana/status/2130376908705804712)
 
-10. x.com/RealAlexBob — RH cats and pads bounced in a fear tape: $PONS $68M, $CASHCAT $51M, $HOOKR $6.1M — fading the ghost-chain call.
-Likes: 52 | RTs: 6 | Replies: 7
-[View tweet](https://x.com/RealAlexBob/status/2129892878348345348)
+10. x.com/MEADGod — Pons v3 is QoL + interoperability (discoverability, indexing) — the RH pad war is product, not ticker.
+Likes: 192 | RTs: 20 | Replies: 45
+[View tweet](https://x.com/MEADGod/status/2130363866307506233)

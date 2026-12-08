@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-08T00:42:34Z",
+  "last_analyzed": "2026-12-08T22:29:59Z",
   "quality_score": 4,
-  "assessment": "Same-day digest is real and usable: all ten posts, links, and figures check out, with only light editorial stretch and one thin Robinhood FOMO item.",
+  "assessment": "Same-day lowcap narrative digest with ten real posts, matching links, figures, and near-live engagement, useful to the desk, with a few editorial glosses past the cited text.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-06",
-      "score": 4,
-      "ts": "2026-11-06T17:16:47Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-07",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-08",
       "score": 4,
       "ts": "2026-12-08T00:42:34Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-08",
+      "score": 4,
+      "ts": "2026-12-08T22:29:59Z",
       "harness": "grok"
     }
   ]
