@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-06T20:53:36Z",
+  "last_analyzed": "2026-12-08T00:42:34Z",
   "quality_score": 4,
-  "assessment": "All nine cited posts, links, and engagement counts check out against live tweets and the BN254 tape is the real story, with only light editorial stretch (Launchy as the PQ trade, Quantumglow folded into the weekly, 'volume is dead') and thin same-day lowcap FOMO.",
+  "assessment": "Same-day digest is real and usable: all ten posts, links, and figures check out, with only light editorial stretch and one thin Robinhood FOMO item.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-05",
-      "score": 4,
-      "ts": "2026-11-05T17:50:22Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-06",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-06",
       "score": 4,
       "ts": "2026-12-06T20:53:36Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-08",
+      "score": 4,
+      "ts": "2026-12-08T00:42:34Z",
       "harness": "grok"
     }
   ]
