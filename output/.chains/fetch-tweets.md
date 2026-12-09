@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-08)*
-_Pumpfun is writing $1M checks under a $10k cap to keep Solana spot alive, while Robinhood ships perps and tokenization moves from wrappers to issuer-sponsored shares._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-09)*
+_Hawkish hike, PQ now an industry letter, and Pumpfun still writing checks to small callers into tomorrow's $10k-capped Christmas Comp — RH says 63% of stock-token volume already happens after hours._
 
-*Pumpfun $10k-cap Christmas Comp*
-1. x.com/Pumpfun — $1M for the top 30 spot PnL traders, $10k max so whales cannot buy the board; starts Dec 10 16:00 UTC through Christmas Eve.
-Likes: 729 | RTs: 101 | Replies: 262
-[View tweet](https://x.com/Pumpfun/status/2130354183006249055)
+*PQ letter vs trench defensive memes*
+1. x.com/BlockchainAssn — Coinbase, PayPal, Ripple and a16z among 83 orgs pledging NIST PQ roadmaps — the week's FUD is now a trade-association product.
+Likes: 215 | RTs: 69 | Replies: 28
+[View tweet](https://x.com/BlockchainAssn/status/2130744288065781772)
 
-2. x.com/a1lon9 — Frames the $1M as a trench-survival subsidy after "the hardest stretch": Hanukkah $1M/day callouts roll into Christmas, $450k for places 4–30.
-Likes: 423 | RTs: 41 | Replies: 252
-[View tweet](https://x.com/a1lon9/status/2130354808469025017)
+2. x.com/ShytoshiKusama — SHIB's Shy launched $QNTS on Pump as a "defensive meme" with zero chain utility so scammers cannot squat the Quantiss PQ L1 name.
+Likes: 131 | RTs: 30 | Replies: 68
+[View tweet](https://x.com/ShytoshiKusama/status/2130772670275067923)
 
-3. x.com/a1lon9 — 9,200 accounts with under 100 trader followers earned $640k in 7 days — the "only KOLs get paid" claim is what he is killing.
-Likes: 188 | RTs: 16 | Replies: 155
-[View tweet](https://x.com/a1lon9/status/2130398739177357802)
+*Pumpfun paying small callers into a $10k Christmas Comp*
+3. x.com/Pumpfun — Official line: small accounts' share of Callout Rewards has risen every week since inception — the daily pot is being sold as anti-KOL.
+Likes: 271 | RTs: 36 | Replies: 135
+[View tweet](https://x.com/Pumpfun/status/2130730970567639416)
 
-*Robinhood perps vs Pump incentives*
-4. x.com/RobinhoodApp — Crypto perps live 24/7, no expiry — RH is now stocks + memes + perps on one tape.
-Likes: 491 | RTs: 45 | Replies: 127
-[View tweet](https://x.com/RobinhoodApp/status/2130354322508496957)
+4. x.com/PumpfunEco — Comp starts tomorrow 16:00 UTC: $10k max own funds, tick-to-count, realized PnL compounds, spot only — whale-proof by design.
+Likes: 181 | RTs: 27 | Replies: 57
+[View tweet](https://x.com/PumpfunEco/status/2130735212216635577)
 
-5. x.com/blknoiz06 — Calls Robinhood "the pump app without the $1M/day incentives" — that is the CT frame for the listing.
-Likes: 334 | RTs: 14 | Replies: 200
-[View tweet](https://x.com/blknoiz06/status/2130361862256746745)
+5. x.com/a1lon9 — 1% block0 fee already cut non-dev block0 buys 26.3%→19.2%; deployers shifted to block 1 and a follow-on fee is on the table.
+Likes: 105 | RTs: 13 | Replies: 95
+[View tweet](https://x.com/a1lon9/status/2130776497015398789)
 
-*Issuer-sponsored stocks + onchain votes*
-6. x.com/The_DTCC — Proxy voting for tokenized stocks with Broadridge, targeting 1H 2027 — the gap vs wrapped-stock notes that carry no rights.
-Likes: 312 | RTs: 60 | Replies: 0
-[View tweet](https://x.com/The_DTCC/status/2129942456242507992)
+*RH after-hours stocks; Pons 100k names; slop mint*
+6. x.com/RobinhoodCrypto — 63% of November stock-token volume happened outside US hours — RH's own number for the 24/7 tape vs Nasdaq 23/5.
+Likes: 236 | RTs: 27 | Replies: 49
+[View tweet](https://x.com/RobinhoodCrypto/status/2130744726248935849)
 
-7. x.com/TheBlockCo — Broadridge is the first S&P 500 issuer to tokenize its own common stock 1:1, keeping recordkeeping and voting onchain.
-Likes: 12 | RTs: 3 | Replies: 3
-[View tweet](https://x.com/TheBlockCo/status/2130409598825971916)
+7. x.com/MEADGod — Pons web app hit 100,000 registered named wallets — distribution print, not ticker.
+Likes: 202 | RTs: 20 | Replies: 32
+[View tweet](https://x.com/MEADGod/status/2130726897612902578)
 
-8. x.com/jessepollak — Inference markets are the second Base bid tonight — agent spend growing beside stock-token volume.
-Likes: 265 | RTs: 33 | Replies: 83
-[View tweet](https://x.com/jessepollak/status/2130295684662460913)
+8. x.com/AI_SlopRH — Free mint on Robinhood Chain Dec 17 with team/GTD/FCFS windows — first named NFT event on the chain this week.
+Likes: 233 | RTs: 76 | Replies: 88
+[View tweet](https://x.com/AI_SlopRH/status/2130743204680991056)
 
-*Solana rails, Pons v3 pad war*
-9. x.com/solana — 27% of stablecoin transfers ran on Solana in November, up from 16% a year ago — rails thesis while meme volume is dead.
-Likes: 423 | RTs: 56 | Replies: 103
-[View tweet](https://x.com/solana/status/2130376908705804712)
+*Ansem buying the hawkish print; Base tokenizes AI usage*
+9. x.com/blknoiz06 — Would have max-shorted this Warsh presser at 80k; at −50% in a month plus "supercomputers that don't exist yet" he is buying.
+Likes: 330 | RTs: 14 | Replies: 65
+[View tweet](https://x.com/blknoiz06/status/2130770118367940792)
 
-10. x.com/MEADGod — Pons v3 is QoL + interoperability (discoverability, indexing) — the RH pad war is product, not ticker.
-Likes: 192 | RTs: 20 | Replies: 45
-[View tweet](https://x.com/MEADGod/status/2130363866307506233)
+10. x.com/base — VeniceAI's Diem turns $1/day of AI usage into a transferable token on Base — usage you can hold or pass, not pay-as-you-go.
+Likes: 259 | RTs: 40 | Replies: 51
+[View tweet](https://x.com/base/status/2130372948489900328)
