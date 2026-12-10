@@ -1,5 +1,1 @@
-The heartbeat skill is the ambient fleet check (empty selector). I'll read memory, cron state, and the repo config, then run the checks and regenerate the status page.Stalled dependabot PRs are the only finding, and they were already logged yesterday, so I will refresh the status page and skip a repeat notification.**STATUS_PAGE=WATCH** — wrote `docs/status.md`. Notification skipped (same stalled PRs were logged 2026-12-07 11:26 UTC, inside 48h).
-
-🟡 **STALLED:** PR #6 (webhook deps, updated 2026-12-01 21:44 UTC), PR #7 (github-actions, updated 2026-12-01 22:33 UTC), PR #8 (mcp-server deps, updated 2026-12-01 21:31 UTC), PR #10 (dashboard deps, updated 2026-12-01 20:21 UTC) — quiet ~157–159h.
-
-P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-07 11:27 UTC (~24h, under the 36h self-check). No urgent issues. No flagged memory items. `fetch-tweets` last succeeded 2026-12-08 00:42 UTC (~11h, inside 2× its daily interval). Next scheduled run is `fetch-tweets` at 17:00 UTC.
+🔴 SELF-CHECK: heartbeat last success 2026-12-08 11:17 UTC (~47h ago, >36h) — may be unreliable
