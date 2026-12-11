@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-09T21:53:12Z",
+  "last_analyzed": "2026-12-11T03:12:28Z",
   "quality_score": 4,
-  "assessment": "Same-day digest is verifiable and desk-usable: all ten links, handles, and engagement figures match live posts, and the Pump fee, comp rules, and defensive-meme notes are actionable, with only light gloss beyond the tweet text.",
+  "assessment": "Verified Dec 10–11 tweet links and stats; a dense, desk-aligned lowcap narrative digest that treats the $PONS Robinhood listing as sell-the-news, with one material miss calling PoorGoat the first $1M callout earner.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-08",
-      "score": 4,
-      "ts": "2026-11-08T19:09:59Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-09",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-09",
       "score": 4,
       "ts": "2026-12-09T21:53:12Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 4,
+      "ts": "2026-12-11T03:12:28Z",
       "harness": "grok"
     }
   ]

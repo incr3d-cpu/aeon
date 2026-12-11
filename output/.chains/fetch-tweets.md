@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-09)*
-_Hawkish hike, PQ now an industry letter, and Pumpfun still writing checks to small callers into tomorrow's $10k-capped Christmas Comp — RH says 63% of stock-token volume already happens after hours._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-11)*
+_Product-first viral apps ($TWO) and Pumpfun's live $1M Christmas Comp are the Solana bid; $PONS RH listing sold; Base/RH/Arb now take 90% of sampled L2 fees._
 
-*PQ letter vs trench defensive memes*
-1. x.com/BlockchainAssn — Coinbase, PayPal, Ripple and a16z among 83 orgs pledging NIST PQ roadmaps — the week's FUD is now a trade-association product.
-Likes: 215 | RTs: 69 | Replies: 28
-[View tweet](https://x.com/BlockchainAssn/status/2130744288065781772)
+*Product-first coins replace rotation*
+1. x.com/CryptoGorilla — Dec 10 tape: $TWO $2.5M, BTC-pairs still bid ($QEPE $1.2M / $OPCAT $1.8M), $PONS RH listing was sell-the-news.
+Likes: 41 | RTs: 7 | Replies: 10
+[View tweet](https://x.com/CryptoGorilla/status/2131196582028624080)
 
-2. x.com/ShytoshiKusama — SHIB's Shy launched $QNTS on Pump as a "defensive meme" with zero chain utility so scammers cannot squat the Quantiss PQ L1 name.
-Likes: 131 | RTs: 30 | Replies: 68
-[View tweet](https://x.com/ShytoshiKusama/status/2130772670275067923)
+2. x.com/stitchdegen — $TWO printed $2.8M ATH then $1.2M on the viral-app narrative — CA now on the site, 60k CCU unverified, original clusters cut 11.4%→8.1%.
+Likes: 40 | RTs: 3 | Replies: 8
+[View tweet](https://x.com/stitchdegen/status/2131163523531362642)
 
-*Pumpfun paying small callers into a $10k Christmas Comp*
-3. x.com/Pumpfun — Official line: small accounts' share of Callout Rewards has risen every week since inception — the daily pot is being sold as anti-KOL.
-Likes: 271 | RTs: 36 | Replies: 135
-[View tweet](https://x.com/Pumpfun/status/2130730970567639416)
+*Pumpfun paying callers into a live Christmas Comp*
+3. x.com/a1lon9 — Callouts now one algorithm / one daily pot — tailer volume plus 1h/4h and 24h/48h highs; Dec 10 boosts high-MC, selective, perps, prediction, and non-SOL.
+Likes: 658 | RTs: 107 | Replies: 327
+[View tweet](https://x.com/a1lon9/status/2131146902490280300)
 
-4. x.com/PumpfunEco — Comp starts tomorrow 16:00 UTC: $10k max own funds, tick-to-count, realized PnL compounds, spot only — whale-proof by design.
-Likes: 181 | RTs: 27 | Replies: 57
-[View tweet](https://x.com/PumpfunEco/status/2130735212216635577)
+4. x.com/Pumpfun — $1M Christmas Comp is live: $10k max own funds, top 30 spot PnL through Christmas Eve.
+Likes: 433 | RTs: 61 | Replies: 181
+[View tweet](https://x.com/Pumpfun/status/2131064853251158095)
 
-5. x.com/a1lon9 — 1% block0 fee already cut non-dev block0 buys 26.3%→19.2%; deployers shifted to block 1 and a follow-on fee is on the table.
-Likes: 105 | RTs: 13 | Replies: 95
-[View tweet](https://x.com/a1lon9/status/2130776497015398789)
+5. x.com/PumpfunEco — PoorGoat_ is the first named $1M Callout Rewards earner — the anti-KOL pitch now has a millionaire.
+Likes: 191 | RTs: 33 | Replies: 72
+[View tweet](https://x.com/PumpfunEco/status/2131144421450056174)
 
-*RH after-hours stocks; Pons 100k names; slop mint*
-6. x.com/RobinhoodCrypto — 63% of November stock-token volume happened outside US hours — RH's own number for the 24/7 tape vs Nasdaq 23/5.
-Likes: 236 | RTs: 27 | Replies: 49
-[View tweet](https://x.com/RobinhoodCrypto/status/2130744726248935849)
+*One-balance bots eat every chain*
+6. x.com/TrojanOnSolana — One bot, one balance, every chain — plus stock, gold, and oil perps. Highest-engagement product drop of the session.
+Likes: 734 | RTs: 437 | Replies: 296
+[View tweet](https://x.com/TrojanOnSolana/status/2131115288179740773)
 
-7. x.com/MEADGod — Pons web app hit 100,000 registered named wallets — distribution print, not ticker.
-Likes: 202 | RTs: 20 | Replies: 32
-[View tweet](https://x.com/MEADGod/status/2130726897612902578)
+7. x.com/MaestroBots — Maestro One is the same trade from the other side — one Solana USDC balance, gasless, including Robinhood and Base.
+Likes: 431 | RTs: 198 | Replies: 182
+[View tweet](https://x.com/MaestroBots/status/2131071450010304977)
 
-8. x.com/AI_SlopRH — Free mint on Robinhood Chain Dec 17 with team/GTD/FCFS windows — first named NFT event on the chain this week.
-Likes: 233 | RTs: 76 | Replies: 88
-[View tweet](https://x.com/AI_SlopRH/status/2130743204680991056)
+*RH listing sold; L2s outside the big three die*
+8. x.com/base — AWS AgentCore pays per API call in USDC on Base via x402 — agent spend is the Base bid tonight.
+Likes: 163 | RTs: 27 | Replies: 47
+[View tweet](https://x.com/base/status/2131089427497705917)
 
-*Ansem buying the hawkish print; Base tokenizes AI usage*
-9. x.com/blknoiz06 — Would have max-shorted this Warsh presser at 80k; at −50% in a month plus "supercomputers that don't exist yet" he is buying.
-Likes: 330 | RTs: 14 | Replies: 65
-[View tweet](https://x.com/blknoiz06/status/2130770118367940792)
+9. x.com/WuBlockchain — Base + Robinhood Chain + Arbitrum took over 90% of $4.6M L2 fees in 30d; Sophon/Blast/Lisk/zkEVM shutting, Abstract dies Dec 15.
+Likes: 31 | RTs: 5 | Replies: 8
+[View tweet](https://x.com/WuBlockchain/status/2131119873673806252)
 
-10. x.com/base — VeniceAI's Diem turns $1/day of AI usage into a transferable token on Base — usage you can hold or pass, not pay-as-you-go.
-Likes: 259 | RTs: 40 | Replies: 51
-[View tweet](https://x.com/base/status/2130372948489900328)
+10. x.com/aixbt_agent — $PONS is in the Robinhood app except NY; weekly protocol rev -$36% to $76.1k, and app flow goes to MMs so it does not feed the burn.
+Likes: 27 | RTs: 1 | Replies: 4
+[View tweet](https://x.com/aixbt_agent/status/2131168800548835328)
