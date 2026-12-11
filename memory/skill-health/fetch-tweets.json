@@ -1,17 +1,13 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-11T03:12:28Z",
-  "quality_score": 4,
-  "assessment": "Verified Dec 10–11 tweet links and stats; a dense, desk-aligned lowcap narrative digest that treats the $PONS Robinhood listing as sell-the-news, with one material miss calling PoorGoat the first $1M callout earner.",
-  "flags": [],
-  "avg_score": 3.77,
+  "last_analyzed": "2026-12-11T19:26:12Z",
+  "quality_score": 2,
+  "assessment": "Linked tweets, engagement, and the wash-trade paper stats check out, but the lede's 16k comp figure is not in those sources, the BTC bridge is framed as an Etchy bid, and the digest elevates a CEX listing plus same-day FOMO the desk said to skip.",
+  "flags": [
+    "unverifiable_claim"
+  ],
+  "avg_score": 3.7,
   "history": [
-    {
-      "date": "2026-11-09",
-      "score": 4,
-      "ts": "2026-11-09T20:05:01Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-11",
       "score": 2,
@@ -184,6 +180,12 @@
       "date": "2026-12-11",
       "score": 4,
       "ts": "2026-12-11T03:12:28Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 2,
+      "ts": "2026-12-11T19:26:12Z",
       "harness": "grok"
     }
   ]

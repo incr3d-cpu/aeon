@@ -1,46 +1,46 @@
 *Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-11)*
-_Product-first viral apps ($TWO) and Pumpfun's live $1M Christmas Comp are the Solana bid; $PONS RH listing sold; Base/RH/Arb now take 90% of sampled L2 fees._
+_Four bids: wash-trade paper vs 16k still in Pumpfun's $1M Comp, RH lists $PONS then adds 7 stock tokens, BTC bridging into Solana Runes, $USELESS and $MIHAO as the named bags._
 
-*Product-first coins replace rotation*
-1. x.com/CryptoGorilla — Dec 10 tape: $TWO $2.5M, BTC-pairs still bid ($QEPE $1.2M / $OPCAT $1.8M), $PONS RH listing was sell-the-news.
-Likes: 41 | RTs: 7 | Replies: 10
-[View tweet](https://x.com/CryptoGorilla/status/2131196582028624080)
+*Wash-trade paper vs Comp grind*
+1. x.com/ThinkingUSD — 15M Pumpfun tokens later: 1% graduate, top 1% of creator clusters minted 58.6% of the factory, wash trades 10x the graduation rate.
+Likes: 2249 | RTs: 187 | Replies: 173
+[View tweet](https://x.com/ThinkingUSD/status/2131043682308555093)
 
-2. x.com/stitchdegen — $TWO printed $2.8M ATH then $1.2M on the viral-app narrative — CA now on the site, 60k CCU unverified, original clusters cut 11.4%→8.1%.
-Likes: 40 | RTs: 3 | Replies: 8
-[View tweet](https://x.com/stitchdegen/status/2131163523531362642)
+2. x.com/Pumpfun — Day 1 wrap: ilyunow held 1st for 19 of 24 hours; Top 30 split $1M through Christmas Eve.
+Likes: 179 | RTs: 10 | Replies: 67
+[View tweet](https://x.com/Pumpfun/status/2131442027170836641)
 
-*Pumpfun paying callers into a live Christmas Comp*
-3. x.com/a1lon9 — Callouts now one algorithm / one daily pot — tailer volume plus 1h/4h and 24h/48h highs; Dec 10 boosts high-MC, selective, perps, prediction, and non-SOL.
-Likes: 658 | RTs: 107 | Replies: 327
-[View tweet](https://x.com/a1lon9/status/2131146902490280300)
+*PONS listing plus seven stock pairs*
+3. x.com/RobinhoodApp — Official $PONS listing on Robinhood Crypto — the pad token is now an app asset, not just a chain ticker.
+Likes: 1152 | RTs: 144 | Replies: 229
+[View tweet](https://x.com/RobinhoodApp/status/2131044762333417502)
 
-4. x.com/Pumpfun — $1M Christmas Comp is live: $10k max own funds, top 30 spot PnL through Christmas Eve.
-Likes: 433 | RTs: 61 | Replies: 181
-[View tweet](https://x.com/Pumpfun/status/2131064853251158095)
+4. x.com/RobinhoodCrypto — Seven household names (PEP, KO, MNST, SBUX, DPZ, CMG, DASH) hit RH Chain, taking stock tokens past 200.
+Likes: 178 | RTs: 17 | Replies: 57
+[View tweet](https://x.com/RobinhoodCrypto/status/2131405165454663896)
 
-5. x.com/PumpfunEco — PoorGoat_ is the first named $1M Callout Rewards earner — the anti-KOL pitch now has a millionaire.
-Likes: 191 | RTs: 33 | Replies: 72
-[View tweet](https://x.com/PumpfunEco/status/2131144421450056174)
+5. x.com/ponsdotfamily — Those same seven tickers are live as Pons launch pairs — the listing is immediately a pad primitive.
+Likes: 151 | RTs: 22 | Replies: 29
+[View tweet](https://x.com/ponsdotfamily/status/2131447111082537236)
 
-*One-balance bots eat every chain*
-6. x.com/TrojanOnSolana — One bot, one balance, every chain — plus stock, gold, and oil perps. Highest-engagement product drop of the session.
-Likes: 734 | RTs: 437 | Replies: 296
-[View tweet](https://x.com/TrojanOnSolana/status/2131115288179740773)
+*BTC-to-Solana via Etchy*
+6. x.com/Raydium — A dormant wallet bridged 50 BTC (~$2.12M) onto Solana — size print behind the BTC-on-SOL bid.
+Likes: 321 | RTs: 31 | Replies: 75
+[View tweet](https://x.com/Raydium/status/2131395384400572855)
 
-7. x.com/MaestroBots — Maestro One is the same trade from the other side — one Solana USDC balance, gasless, including Robinhood and Base.
-Likes: 431 | RTs: 198 | Replies: 182
-[View tweet](https://x.com/MaestroBots/status/2131071450010304977)
+7. x.com/EtchydotFun — Bitcoin Rune pools now indexed inside the Pumpfun app — Runes distribution piggybacks the biggest Solana terminal.
+Likes: 130 | RTs: 32 | Replies: 25
+[View tweet](https://x.com/EtchydotFun/status/2131435670707089731)
 
-*RH listing sold; L2s outside the big three die*
-8. x.com/base — AWS AgentCore pays per API call in USDC on Base via x402 — agent spend is the Base bid tonight.
-Likes: 163 | RTs: 27 | Replies: 47
-[View tweet](https://x.com/base/status/2131089427497705917)
+8. x.com/deg_ape — Claims Etchy did $100k platform revenue last week at ~$5M mcap vs $STONK/$PONS sitting 30x higher.
+Likes: 122 | RTs: 9 | Replies: 7
+[View tweet](https://x.com/deg_ape/status/2131442353902924042)
 
-9. x.com/WuBlockchain — Base + Robinhood Chain + Arbitrum took over 90% of $4.6M L2 fees in 30d; Sophon/Blast/Lisk/zkEVM shutting, Abstract dies Dec 15.
-Likes: 31 | RTs: 5 | Replies: 8
-[View tweet](https://x.com/WuBlockchain/status/2131119873673806252)
+*Named bags — $USELESS and $MIHAO*
+9. x.com/theunipcs — Reiterates $USELESS as this cycle's first $1B meme and the DOGE/PEPE analog, bookmarking his October call.
+Likes: 565 | RTs: 59 | Replies: 166
+[View tweet](https://x.com/theunipcs/status/2131391553193349275)
 
-10. x.com/aixbt_agent — $PONS is in the Robinhood app except NY; weekly protocol rev -$36% to $76.1k, and app flow goes to MMs so it does not feed the burn.
-Likes: 27 | RTs: 1 | Replies: 4
-[View tweet](https://x.com/aixbt_agent/status/2131168800548835328)
+10. x.com/domwoods — Ansem named $MIHAO his main cycle meme and said public lowcap bids are -EV for him — OG community predates the endorsement.
+Likes: 108 | RTs: 23 | Replies: 20
+[View tweet](https://x.com/domwoods/status/2131405480207569142)
