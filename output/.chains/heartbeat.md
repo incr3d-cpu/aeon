@@ -1,7 +1,5 @@
-I'll read the heartbeat skill and follow it.The selector is empty, so this is the ambient fleet check. I'll load memory, cron state, and the schedule next.Fleet state is present. I'll read the last two days of logs and check open PRs and issues.Stalled dependabot PRs are the only finding, and they were already logged yesterday, so I will refresh the status page and skip a repeat notification.🟡 WATCH. Four Dependabot PRs are still stalled, and no new alert went out.
+I'll run the heartbeat ambient fleet check for 2026-12-12. First I'm loading memory, recent logs, and fleet state.Fleet is healthy except four dependabot PRs that have been quiet for about 10 days. Those were already logged yesterday, so I will refresh the status page and skip a repeat notification.**STATUS_PAGE=WATCH** — wrote `docs/status.md`. Notification skipped (same four PRs logged 2026-12-11, inside 48h).
 
-P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-10 10:04 UTC (~33h, under the 36h self-check). `fetch-tweets` last succeeded 2026-12-11 03:12 UTC. Issue #5 has no urgent label. Nothing in memory is flagged.
+🟡 STALLED: PR #6 (webhook deps), PR #7 (github-actions), PR #8 (mcp-server deps), PR #10 (dashboard deps) — quiet ~252–254h, last touched 2026-12-01.
 
-P1 is unchanged: PRs #6, #7, #8, and #10 have been quiet since 2026-12-01 (~237–239h). The same four were logged 2026-12-10 10:04 UTC, so the notification was skipped.
-
-`docs/status.md` is updated. Next scheduled run is heartbeat at 08:00 UTC.
+P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-11 19:23 UTC (~15h, under the 36h self-check). No urgent issues. No flagged memory items. `fetch-tweets` last succeeded 2026-12-11 19:26 UTC (~15h, inside the 48h window). Next scheduled run is `fetch-tweets` at 17:00 UTC.
