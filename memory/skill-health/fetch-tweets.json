@@ -1,19 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-11T19:26:12Z",
-  "quality_score": 2,
-  "assessment": "Linked tweets, engagement, and the wash-trade paper stats check out, but the lede's 16k comp figure is not in those sources, the BTC bridge is framed as an Etchy bid, and the digest elevates a CEX listing plus same-day FOMO the desk said to skip.",
-  "flags": [
-    "unverifiable_claim"
-  ],
-  "avg_score": 3.7,
+  "last_analyzed": "2026-12-13T02:04:12Z",
+  "quality_score": 4,
+  "assessment": "Sourced Dec 12–13 digest: links, handles, and figures match the tweets, but it restates same-day narrative tape without a first/not-first cut or contract-level next step.",
+  "flags": [],
+  "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-11",
-      "score": 2,
-      "ts": "2026-11-11T17:22:25Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-12",
       "score": 4,
@@ -186,6 +178,12 @@
       "date": "2026-12-11",
       "score": 2,
       "ts": "2026-12-11T19:26:12Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 4,
+      "ts": "2026-12-13T02:04:12Z",
       "harness": "grok"
     }
   ]
