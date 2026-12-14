@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-14T05:57:42Z",
+  "last_analyzed": "2026-12-14T23:38:44Z",
   "quality_score": 4,
-  "assessment": "Verified Dec 13–14 tape: tweet IDs, engagement, and mcap figures match the posts and are grouped for the desk; Base is labeled official while the $500 floor, trenchers, and named wallets come from the quote, and there is no first/not-first call.",
+  "assessment": "Same-day lowcap tape read with real handles, status IDs, and engagement that match the posts; useful and structured, but the lede states tweet claims as fact and it skips first/not-first plus CAs on the tradable names.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-13",
-      "score": 4,
-      "ts": "2026-11-13T21:43:48Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-14",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-14",
       "score": 4,
       "ts": "2026-12-14T05:57:42Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-14",
+      "score": 4,
+      "ts": "2026-12-14T23:38:44Z",
       "harness": "grok"
     }
   ]

@@ -1,38 +1,46 @@
 *Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-14)*
-_Etchy/Brok own the tape — $ETCHY $6.9M, Brok v0.2 inscribed on Bitcoin — while Pumpfun ships long/short perps filters, $CLAWDE hits a $4.5M ATH on RH, and Base pays trenchers $500–$5k._
+_Etchy/Brok still own the tape — Brok now sits on every Bitcoin full node and a pocket Pi — while Pumpfun prints a $50M caller payday, Solana and Vitalik race post-quantum, and Float plus Base stock-yield vaults keep the stock-pair lane bid._
 
-*Bitcoin Runes own the tape*
-1. x.com/tetsuoai — Brok v0.2 is in testing at 360M params (23× v0.1), seeded from a 4T-token model, after Bitcoin Magazine put the "inscribe it so they can't ban it" pitch on blast.
-Likes: 996 | RTs: 135 | Replies: 83
-[View tweet](https://x.com/tetsuoai/status/2132199164234936333)
+*Brok goes from chain to pocket*
+1. x.com/tetsuoai — Claims every Bitcoin full node on earth is now hosting Brok after the model hit X trending.
+Likes: 817 | RTs: 121 | Replies: 76
+[View tweet](https://x.com/tetsuoai/status/2132428073752830236)
 
-2. x.com/EtchydotFun — $85M has now cleared the Bitcoin-Runes-on-SOL pad.
-Likes: 243 | RTs: 61 | Replies: 44
-[View tweet](https://x.com/EtchydotFun/status/2132216027677139237)
+2. x.com/tetsuoai — Pocket Brok: the model now runs locally on a Raspberry Pi Zero 2 W.
+Likes: 149 | RTs: 25 | Replies: 12
+[View tweet](https://x.com/tetsuoai/status/2132611326463889605)
 
-3. x.com/CryptoGorilla — Dec 13 tape is bitcoin-paired Etchy: $ETCHY $6.9M, $BROK $1.5M, $OPCAT $1.4M, $ORDILINK $700k; $CLAWDE ATH $4.5M on RH; $PUNCH back to $3.8M.
-Likes: 64 | RTs: 1 | Replies: 6
-[View tweet](https://x.com/CryptoGorilla/status/2132317007957680489)
+3. x.com/PumpfunEco — $ETCHY +28% on the day; pad thesis is Bitcoin Runes tradable at Solana speed.
+Likes: 105 | RTs: 23 | Replies: 17
+[View tweet](https://x.com/PumpfunEco/status/2132580509926727967)
 
-*Pumpfun ships perps positioning*
-4. x.com/Pumpfun — Perps callouts and holders can now be filtered long vs short — positioning is a first-class social surface, not just a chart.
-Likes: 279 | RTs: 40 | Replies: 109
-[View tweet](https://x.com/Pumpfun/status/2132195698195960042)
+*Pumpfun pays callers $50M*
+4. x.com/Pumpfun — Callers have earned $50,000,000 in four months — the social feed is the payout layer.
+Likes: 443 | RTs: 41 | Replies: 199
+[View tweet](https://x.com/Pumpfun/status/2132497860256260352)
 
-5. x.com/a1lon9 — Top-100 on the daily board now takes $25k+ PnL (was $1k in August); Callout + comps still paying tens of millions into a dead tape.
-Likes: 376 | RTs: 15 | Replies: 232
-[View tweet](https://x.com/a1lon9/status/2132150163678576794)
+5. x.com/a1lon9 — Best traders get paid heavy or they leave; niche + content is the compounding path because the recs engine surfaces it.
+Likes: 270 | RTs: 24 | Replies: 165
+[View tweet](https://x.com/a1lon9/status/2132533480139743236)
 
-*RH stock-paired prints a flagship*
-6. x.com/ponsdotfamily — Tees the next stock-token wave after last week's PEP/KO/MNST/SBUX/DPZ/CMG/DASH set.
-Likes: 375 | RTs: 38 | Replies: 88
-[View tweet](https://x.com/ponsdotfamily/status/2132229751486194011)
+*Post-quantum race, SOL vs ETH*
+6. x.com/solana — Dec 14 PQ update: 18k TPS on a fully post-quantum Agave cluster, PQ signing tested on mainnet, PQ DeFi + STARKraft on devnet; asset security targeted for March 31, 2027.
+Likes: 1126 | RTs: 223 | Replies: 134
+[View tweet](https://x.com/solana/status/2132517855291646292)
 
-7. x.com/stitchdegen — $CLAWDE (ANT-paired Claude-cat) printed a $4.5M ATH, 4.3k holders, $1M+ 24h vol; Nasdaq-100 ANT inclusion Dec 21 is the next attention window.
-Likes: 103 | RTs: 13 | Replies: 28
-[View tweet](https://x.com/stitchdegen/status/2132189842641715641)
+7. x.com/VitalikButerin — If AI cyber breaks Ethereum his net worth drops ~90%; he is not selling — the PQAI "war mode" is the ETH narrative.
+Likes: 34808 | RTs: 4025 | Replies: 2746
+[View tweet](https://x.com/VitalikButerin/status/2132091765842972908)
 
-*Base pays the trenchers*
-8. x.com/base — Official: grants of $500–$5k going to builders, creators, and trenchers — named wallets, not just brand names.
-Likes: 543 | RTs: 79 | Replies: 147
-[View tweet](https://x.com/base/status/2132107214177653193)
+*Stock-pair lane and product-first*
+8. x.com/floatdotxyz — Float is coming to Robinhood Chain; launch on Solana or RH, same product.
+Likes: 264 | RTs: 36 | Replies: 47
+[View tweet](https://x.com/floatdotxyz/status/2132230987115319525)
+
+9. x.com/jessepollak — Tokenized-stock yield vault live on Base: ~30% APR USDC, Coinbase stocks as Aave collateral, 1:1 hedge on Hyperliquid.
+Likes: 101 | RTs: 9 | Replies: 25
+[View tweet](https://x.com/jessepollak/status/2132578269514141869)
+
+10. x.com/stitchdegen — TwoStrangers ($TWO) now has a CEO, 280M-view origin post, 25M unique visitors in 7 days, and a buyback/burn + in-app spend roadmap — the product-first thesis finally has a token sink.
+Likes: 101 | RTs: 14 | Replies: 30
+[View tweet](https://x.com/stitchdegen/status/2132533490424180779)
