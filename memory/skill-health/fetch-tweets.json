@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-13T02:04:12Z",
+  "last_analyzed": "2026-12-14T05:57:42Z",
   "quality_score": 4,
-  "assessment": "Sourced Dec 12–13 digest: links, handles, and figures match the tweets, but it restates same-day narrative tape without a first/not-first cut or contract-level next step.",
+  "assessment": "Verified Dec 13–14 tape: tweet IDs, engagement, and mcap figures match the posts and are grouped for the desk; Base is labeled official while the $500 floor, trenchers, and named wallets come from the quote, and there is no first/not-first call.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-12",
-      "score": 4,
-      "ts": "2026-11-12T20:15:32Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-13",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-13",
       "score": 4,
       "ts": "2026-12-13T02:04:12Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-14",
+      "score": 4,
+      "ts": "2026-12-14T05:57:42Z",
       "harness": "grok"
     }
   ]

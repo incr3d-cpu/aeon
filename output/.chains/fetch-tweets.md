@@ -1,41 +1,38 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-13)*
-_Callout $1M/day boost is over after 5,800 earners; $PONS fully unwound the RH listing dump as Vlad tees 24/7; trenches still print one 7-fig viral a day ($PUNCH, $BEAT, $CALYPSO)._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-14)*
+_Etchy/Brok own the tape — $ETCHY $6.9M, Brok v0.2 inscribed on Bitcoin — while Pumpfun ships long/short perps filters, $CLAWDE hits a $4.5M ATH on RH, and Base pays trenchers $500–$5k._
 
-*Callout $1M/day boost ends*
-1. x.com/a1lon9 — Record 5,800 Callout earners closed the limited $1M/day boost; pot snaps back to ~$400k+ funded mostly by app fees.
-Likes: 499 | RTs: 32 | Replies: 261
-[View tweet](https://x.com/a1lon9/status/2131839825468887241)
+*Bitcoin Runes own the tape*
+1. x.com/tetsuoai — Brok v0.2 is in testing at 360M params (23× v0.1), seeded from a 4T-token model, after Bitcoin Magazine put the "inscribe it so they can't ban it" pitch on blast.
+Likes: 996 | RTs: 135 | Replies: 83
+[View tweet](https://x.com/tetsuoai/status/2132199164234936333)
 
-2. x.com/PumpfunEco — $8M paid in eight days — the boost was a cash firehose, not a marketing number.
-Likes: 139 | RTs: 11 | Replies: 49
-[View tweet](https://x.com/PumpfunEco/status/2131830058150928579)
+2. x.com/EtchydotFun — $85M has now cleared the Bitcoin-Runes-on-SOL pad.
+Likes: 243 | RTs: 61 | Replies: 44
+[View tweet](https://x.com/EtchydotFun/status/2132216027677139237)
 
-3. x.com/gumsays — Reverse-engineered the live algo: tailer volume + 1h/4h + 24h/48h, category boosts, wash = permaban. a1lon9 said he's receptive.
-Likes: 92 | RTs: 6 | Replies: 17
-[View tweet](https://x.com/gumsays/status/2131833968618053688)
+3. x.com/CryptoGorilla — Dec 13 tape is bitcoin-paired Etchy: $ETCHY $6.9M, $BROK $1.5M, $OPCAT $1.4M, $ORDILINK $700k; $CLAWDE ATH $4.5M on RH; $PUNCH back to $3.8M.
+Likes: 64 | RTs: 1 | Replies: 6
+[View tweet](https://x.com/CryptoGorilla/status/2132317007957680489)
 
-*PONS listing dump fully reversed*
-4. x.com/vladtenev — First weekend stock trade is live; CEO tees 24/7 trading as the next RH app primitive.
-Likes: 1805 | RTs: 126 | Replies: 345
-[View tweet](https://x.com/vladtenev/status/2131645291522904350)
+*Pumpfun ships perps positioning*
+4. x.com/Pumpfun — Perps callouts and holders can now be filtered long vs short — positioning is a first-class social surface, not just a chart.
+Likes: 279 | RTs: 40 | Replies: 109
+[View tweet](https://x.com/Pumpfun/status/2132195698195960042)
 
-5. x.com/theunipcs — $PONS fully erased the RH listing dump and is knocking on a 1-month high, with 80-90% of RH pad share on an average day.
-Likes: 485 | RTs: 54 | Replies: 108
-[View tweet](https://x.com/theunipcs/status/2131802877425291442)
+5. x.com/a1lon9 — Top-100 on the daily board now takes $25k+ PnL (was $1k in August); Callout + comps still paying tens of millions into a dead tape.
+Likes: 376 | RTs: 15 | Replies: 232
+[View tweet](https://x.com/a1lon9/status/2132150163678576794)
 
-6. x.com/CryptoGorilla — Buying the "insider dump" on $PONS is +50%; even listing-day tops are back in profit.
-Likes: 53 | RTs: 0 | Replies: 8
-[View tweet](https://x.com/CryptoGorilla/status/2131828903945916783)
+*RH stock-paired prints a flagship*
+6. x.com/ponsdotfamily — Tees the next stock-token wave after last week's PEP/KO/MNST/SBUX/DPZ/CMG/DASH set.
+Likes: 375 | RTs: 38 | Replies: 88
+[View tweet](https://x.com/ponsdotfamily/status/2132229751486194011)
 
-*One 7-fig runner a day*
-7. x.com/CryptoGorilla — Punch the macaque died overnight → $PUNCH to $6.5M; Dario's horse $CALYPSO printed $1.3M SOL / $700k RH; $PONS already +25% off the listing dump.
-Likes: 189 | RTs: 7 | Replies: 19
-[View tweet](https://x.com/CryptoGorilla/status/2131544642139169233)
+7. x.com/stitchdegen — $CLAWDE (ANT-paired Claude-cat) printed a $4.5M ATH, 4.3k holders, $1M+ 24h vol; Nasdaq-100 ANT inclusion Dec 21 is the next attention window.
+Likes: 103 | RTs: 13 | Replies: 28
+[View tweet](https://x.com/stitchdegen/status/2132189842641715641)
 
-8. x.com/y0lloo — $BEAT (Heartbeat) is a fee-loop MM: 1 SOL of fees → up to 400 SOL of volume and deflates supply; a 1:1 BSC copy hit $810k — dev says Pumpfun/PumpSwap fees make Solana the fit.
-Likes: 51 | RTs: 13 | Replies: 26
-[View tweet](https://x.com/y0lloo/status/2131820640604962954)
-
-9. x.com/CryptoGorilla — Dec 12 tape: xQc AI-Roblox coins $300k/$200k, $BEAT $1.8M, $CALYPSO $2.1M, $PONS +50% off the dump, $BONER back to $5M on a Unipcs FOMO thesis.
-Likes: 33 | RTs: 1 | Replies: 5
-[View tweet](https://x.com/CryptoGorilla/status/2131905384545685682)
+*Base pays the trenchers*
+8. x.com/base — Official: grants of $500–$5k going to builders, creators, and trenchers — named wallets, not just brand names.
+Likes: 543 | RTs: 79 | Replies: 147
+[View tweet](https://x.com/base/status/2132107214177653193)
