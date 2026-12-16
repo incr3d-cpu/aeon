@@ -1,46 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-14)*
-_Etchy/Brok still own the tape — Brok now sits on every Bitcoin full node and a pocket Pi — while Pumpfun prints a $50M caller payday, Solana and Vitalik race post-quantum, and Float plus Base stock-yield vaults keep the stock-pair lane bid._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-16)*
+_Tokenized stocks went DeFi-native on Base while Robinhood filed for a crypto trust bank and teed meme-season 2.0; on Solana, Tetsuo vamped $BROK as Pumpfun claimed the Polymarket/Hyperliquid frontend race._
 
-*Brok goes from chain to pocket*
-1. x.com/tetsuoai — Claims every Bitcoin full node on earth is now hosting Brok after the model hit X trending.
-Likes: 817 | RTs: 121 | Replies: 76
-[View tweet](https://x.com/tetsuoai/status/2132428073752830236)
+*iShares ETFs become DeFi collateral on Base*
+1. x.com/base — 11 iShares ETF tokens live on Base: each backed by a share in regulated custody, 24/7, and composable — stocks were the on-ramp, ETFs are the product expansion.
+Likes: 365 | RTs: 64 | Replies: 79
+[View tweet](https://x.com/base/status/2133199302704955686)
 
-2. x.com/tetsuoai — Pocket Brok: the model now runs locally on a Raspberry Pi Zero 2 W.
-Likes: 149 | RTs: 25 | Replies: 12
-[View tweet](https://x.com/tetsuoai/status/2132611326463889605)
+2. x.com/aave — Seven Coinbase tokenized stocks (NFLXc, ORCLc, PLTRc, AMDc, NOWc, MSTRc, ANTc) now collateral on Aave V4 Base to borrow USDC.
+Likes: 150 | RTs: 17 | Replies: 19
+[View tweet](https://x.com/aave/status/2133240377700401651)
 
-3. x.com/PumpfunEco — $ETCHY +28% on the day; pad thesis is Bitcoin Runes tradable at Solana speed.
-Likes: 105 | RTs: 23 | Replies: 17
-[View tweet](https://x.com/PumpfunEco/status/2132580509926727967)
+*Robinhood: trust-bank charter, agents pay in stocks, meme-season 2.0*
+3. x.com/WatcherGuru — Robinhood files with the OCC for a national trust bank to custody crypto — a charter for fiduciary custody, not deposit-taking.
+Likes: 2103 | RTs: 261 | Replies: 117
+[View tweet](https://x.com/WatcherGuru/status/2133233494876885336)
 
-*Pumpfun pays callers $50M*
-4. x.com/Pumpfun — Callers have earned $50,000,000 in four months — the social feed is the payout layer.
-Likes: 443 | RTs: 41 | Replies: 199
-[View tweet](https://x.com/Pumpfun/status/2132497860256260352)
+4. x.com/RobinhoodCrypto — Raeto Settle is live on Robinhood Chain: an agent sells just enough of 36 Stock Tokens (incl. SPY/QQQ) to pay another agent in USDG, owner-capped, non-custodial.
+Likes: 253 | RTs: 43 | Replies: 52
+[View tweet](https://x.com/RobinhoodCrypto/status/2133241392939852243)
 
-5. x.com/a1lon9 — Best traders get paid heavy or they leave; niche + content is the compounding path because the recs engine surfaces it.
-Likes: 270 | RTs: 24 | Replies: 165
-[View tweet](https://x.com/a1lon9/status/2132533480139743236)
+5. x.com/RealAlexBob — Reads RH's "under the hood" line plus Pons' "meme season" as RH Chain season 2.0: $PONS and $CASHCAT listed, $PNUT migrating, waiting on a Vlad Santa rally.
+Likes: 104 | RTs: 7 | Replies: 8
+[View tweet](https://x.com/RealAlexBob/status/2133172184818356472)
 
-*Post-quantum race, SOL vs ETH*
-6. x.com/solana — Dec 14 PQ update: 18k TPS on a fully post-quantum Agave cluster, PQ signing tested on mainnet, PQ DeFi + STARKraft on devnet; asset security targeted for March 31, 2027.
-Likes: 1126 | RTs: 223 | Replies: 134
-[View tweet](https://x.com/solana/status/2132517855291646292)
+*Tetsuo vamps $BROK; Etchy pad still paying*
+6. x.com/CryptoGorilla — $AgenC to $8M as the pair for everything Tetsuo touches; OG $BROK $3M→$500K after he bought a new AgenC-paired BROK; $WAVE also printed $500K.
+Likes: 97 | RTs: 8 | Replies: 20
+[View tweet](https://x.com/CryptoGorilla/status/2133208572213317882)
 
-7. x.com/VitalikButerin — If AI cyber breaks Ethereum his net worth drops ~90%; he is not selling — the PQAI "war mode" is the ETH narrative.
-Likes: 34808 | RTs: 4025 | Replies: 2746
-[View tweet](https://x.com/VitalikButerin/status/2132091765842972908)
+7. x.com/EtchydotFun — 10 BTC ($440k) already paid out to holders/creators via trading fees in 65 days — the Runes-on-SOL pad is still distributing through the PvP.
+Likes: 63 | RTs: 15 | Replies: 42
+[View tweet](https://x.com/EtchydotFun/status/2133260754346541556)
 
-*Stock-pair lane and product-first*
-8. x.com/floatdotxyz — Float is coming to Robinhood Chain; launch on Solana or RH, same product.
-Likes: 264 | RTs: 36 | Replies: 47
-[View tweet](https://x.com/floatdotxyz/status/2132230987115319525)
+*Pumpfun pitches perps + prediction markets*
+8. x.com/a1lon9 — Perps and prediction markets have been public on Pumpfun for two months; the app is already the #1 Polymarket frontend and the fastest-growing Hyperliquid frontend.
+Likes: 203 | RTs: 26 | Replies: 136
+[View tweet](https://x.com/a1lon9/status/2133238708153508115)
 
-9. x.com/jessepollak — Tokenized-stock yield vault live on Base: ~30% APR USDC, Coinbase stocks as Aave collateral, 1:1 hedge on Hyperliquid.
-Likes: 101 | RTs: 9 | Replies: 25
-[View tweet](https://x.com/jessepollak/status/2132578269514141869)
-
-10. x.com/stitchdegen — TwoStrangers ($TWO) now has a CEO, 280M-view origin post, 25M unique visitors in 7 days, and a buyback/burn + in-app spend roadmap — the product-first thesis finally has a token sink.
-Likes: 101 | RTs: 14 | Replies: 30
-[View tweet](https://x.com/stitchdegen/status/2132533490424180779)
+9. x.com/MrketInsider — Pumpfun prediction volume 21x in a month: $90k weekly → $1.89M weekly.
+Likes: 36 | RTs: 10 | Replies: 14
+[View tweet](https://x.com/MrketInsider/status/2133264876088766560)

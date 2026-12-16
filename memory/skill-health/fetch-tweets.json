@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-14T23:38:44Z",
+  "last_analyzed": "2026-12-16T18:31:20Z",
   "quality_score": 4,
-  "assessment": "Same-day lowcap tape read with real handles, status IDs, and engagement that match the posts; useful and structured, but the lede states tweet claims as fact and it skips first/not-first plus CAs on the tradable names.",
+  "assessment": "Same-day digest checks out: nine real posts, matching IDs, and engagement within a few counts of live. Structured and usable for the desk, short of a blunt first/not-first or contract-level read on the lowcaps.",
   "flags": [],
-  "avg_score": 3.77,
+  "avg_score": 3.83,
   "history": [
-    {
-      "date": "2026-11-14",
-      "score": 2,
-      "ts": "2026-11-14T19:39:45Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-15",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-14",
       "score": 4,
       "ts": "2026-12-14T23:38:44Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-16",
+      "score": 4,
+      "ts": "2026-12-16T18:31:20Z",
       "harness": "grok"
     }
   ]
