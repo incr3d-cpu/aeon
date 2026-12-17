@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-16T18:31:20Z",
+  "last_analyzed": "2026-12-17T18:36:43Z",
   "quality_score": 4,
-  "assessment": "Same-day digest checks out: nine real posts, matching IDs, and engagement within a few counts of live. Structured and usable for the desk, short of a blunt first/not-first or contract-level read on the lowcaps.",
+  "assessment": "Accurate, linked same-day digest with real posts and stats a desk can check; short of excellent because it leads with majors and relays KOL pitches without a first/not-first cut.",
   "flags": [],
   "avg_score": 3.83,
   "history": [
-    {
-      "date": "2026-11-15",
-      "score": 4,
-      "ts": "2026-11-15T21:25:22Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-16",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-16",
       "score": 4,
       "ts": "2026-12-16T18:31:20Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 4,
+      "ts": "2026-12-17T18:36:43Z",
       "harness": "grok"
     }
   ]
