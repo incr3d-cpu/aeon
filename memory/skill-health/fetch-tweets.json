@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-17T18:36:43Z",
+  "last_analyzed": "2026-12-18T18:30:11Z",
   "quality_score": 4,
-  "assessment": "Accurate, linked same-day digest with real posts and stats a desk can check; short of excellent because it leads with majors and relays KOL pitches without a first/not-first cut.",
+  "assessment": "Nine linked tweets check out against live posts, metrics, and wording; a tight same-day scan with minor glosses and no contract-level calls.",
   "flags": [],
-  "avg_score": 3.83,
+  "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-11-16",
-      "score": 2,
-      "ts": "2026-11-16T17:39:36Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-17",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-17",
       "score": 4,
       "ts": "2026-12-17T18:36:43Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-18",
+      "score": 4,
+      "ts": "2026-12-18T18:30:11Z",
       "harness": "grok"
     }
   ]
