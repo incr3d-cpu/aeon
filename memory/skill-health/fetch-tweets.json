@@ -1,19 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-19T17:19:47Z",
-  "quality_score": 2,
-  "assessment": "Links, handles, and engagement mostly match real 18–19 Dec 2026 posts, but the $USELESS line invents ATH-vs-BTC, 1.5-year, and bear claims the tweet and chart do not support, and the digest is macro narrative rather than an early-lowcap call.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-20T17:49:49Z",
+  "quality_score": 4,
+  "assessment": "Verified same-day roundup: linked posts, volumes, and the stocks-onchain versus thin-meme read match live sources and the desk's priorities.",
+  "flags": [],
   "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-11-18",
-      "score": 4,
-      "ts": "2026-11-18T23:13:50Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-19",
       "score": 4,
@@ -186,6 +178,12 @@
       "date": "2026-12-19",
       "score": 2,
       "ts": "2026-12-19T17:19:47Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 4,
+      "ts": "2026-12-20T17:49:49Z",
       "harness": "grok"
     }
   ]

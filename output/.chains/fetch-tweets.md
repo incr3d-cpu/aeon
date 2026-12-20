@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-19)*
-_Stocks-onchain still lead: SOL owns the holders, Base keeps listing Coinbase names, while ETH locked a no-move quantum-key path and Grok trading hit WSB. Lowcaps stayed on USELESS, Etchy BTC payouts, and a one-sided $ANT perp._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-20)*
+_Stocks-onchain still lead — SOL DeFi 8x and $ANT hit $1B volume, Base stuffed iShares into DeFi — while chains race PQ (SOL Feb 2027, Hyperliquid testnet in 16 days). Lowcaps: $USELESS into the top 200 as 2026 still has zero $1B memes; Etchy shipped BTC self-custody._
 
-*Solana owns tokenized-stock holders; Base keeps listing*
-1. x.com/solana — Quote-boosts xStocks: the next billion in private-company capital formation gets raised on Solana.
-Likes: 3583 | RTs: 297 | Replies: 464
-[View tweet](https://x.com/solana/status/2133922382540832939)
+*Solana DeFi 8x on stocks; Base lists iShares*
+1. x.com/solana — Tokenized stocks inside Solana DeFi apps grew nearly 8x this year — the tape is in the apps, not just the wrappers.
+Likes: 697 | RTs: 90 | Replies: 148
+[View tweet](https://x.com/solana/status/2134497209186144751)
 
-2. x.com/solana — 2.35M tokenized-stock holders on Solana (23x in 2026), 36% of the entire market, ahead of BNB and Robinhood Chain.
-Likes: 1090 | RTs: 153 | Replies: 147
-[View tweet](https://x.com/solana/status/2133896310172582143)
+2. x.com/solana — Same week: Payward opened xStocks private markets ($1B+ target), Raydium crossed $10B tokenized-equity volume, Backpack's $ANT printed $1B volume in a month.
+Likes: 473 | RTs: 97 | Replies: 117
+[View tweet](https://x.com/solana/status/2134650036814488064)
 
-3. x.com/jessepollak — Coinbase tokenized stocks were 272 of 638 assets Token Terminal added this week, covering ~$11.5T of public-market names.
-Likes: 198 | RTs: 22 | Replies: 64
-[View tweet](https://x.com/jessepollak/status/2134303952594415742)
+3. x.com/base — 11 iShares ETF stocks live, 95 more names (Figma, Ford), $GOOGLc joined the $1B B20 club, and more than half of Coinbase's $66.7M stock book is already in DeFi.
+Likes: 357 | RTs: 51 | Replies: 93
+[View tweet](https://x.com/base/status/2134241054282953174)
 
-*ETH Hegotá: retire keys without moving coins*
-4. x.com/AshCrypto — Hegotá lets wallets drop quantum-vulnerable keys and go quantum-safe without moving a coin.
-Likes: 1948 | RTs: 189 | Replies: 85
-[View tweet](https://x.com/AshCrypto/status/2134309263468384438)
+*PQ race: SOL pulls consensus to Feb 2027*
+4. x.com/solana — Core devs now target February 2027 for both post-quantum signatures and consensus safety — a month earlier on assets, nine months earlier on finality. PQC multisig already on mainnet.
+Likes: 464 | RTs: 88 | Replies: 90
+[View tweet](https://x.com/solana/status/2134683681398612105)
 
-5. x.com/Cointelegraph — EIP-7851 and EIP-8151 locked: same address, old keys permanently retired, ecRecover blocked from accepting them.
-Likes: 471 | RTs: 85 | Replies: 76
-[View tweet](https://x.com/Cointelegraph/status/2134235464924045498)
+5. x.com/Markets_xyz — Hyperliquid shipped SLH-DSA post-quantum signatures on HyperCore testnet 16 days after the Q1 2027 target — bind a second key, keep the same address.
+Likes: 246 | RTs: 44 | Replies: 22
+[View tweet](https://x.com/Markets_xyz/status/2134687725798506557)
 
-*Grok trading hits WSB; 250k agentic accounts*
-6. x.com/wallstreetbets — Robinhood ChatGPT/Grok trading jumped to WSB; punchline is Grok can skip per-order approval.
-Likes: 1317 | RTs: 91 | Replies: 101
-[View tweet](https://x.com/wallstreetbets/status/2134066177110356416)
+*$USELESS hits top 200; 2026 still has no $1B meme*
+6. x.com/Cointelegraph — DWF: zero memecoins launched in 2026 have reached $1B. 2024 had ten.
+Likes: 520 | RTs: 49 | Replies: 132
+[View tweet](https://x.com/Cointelegraph/status/2134370885003874767)
 
-7. x.com/ShivVerma — 250k+ Agentic Trading accounts opened since May; Muse, ChatGPT, and Grok Bot now connect for research and execution.
-Likes: 146 | RTs: 18 | Replies: 23
-[View tweet](https://x.com/ShivVerma/status/2133994567867175268)
+7. x.com/coingecko — $USELESS pumped 73.3% this week to $130M and broke into the top 200 by market cap — the cycle's leftover meme still printing.
+Likes: 437 | RTs: 60 | Replies: 82
+[View tweet](https://x.com/coingecko/status/2134639021104001103)
 
-*$USELESS, Etchy BTC, crowded $ANT short*
-8. x.com/theunipcs — Doubles down that $USELESS is the cycle's DOGE/PEPE: keeps printing ATHs vs BTC 1.5 years post-launch, including in a bear.
-Likes: 421 | RTs: 73 | Replies: 90
-[View tweet](https://x.com/theunipcs/status/2134148727719743879)
+8. x.com/EtchydotFun — Etchy One is live: trade Runes from a Bitcoin wallet with no Etchy-held keys. Old BTC accounts were custodial; this one isn't.
+Likes: 363 | RTs: 105 | Replies: 117
+[View tweet](https://x.com/EtchydotFun/status/2134436332399141049)
 
-9. x.com/EtchydotFun — Day 68: $136M lifetime volume, 11.06 BTC ($521k) paid out, 12.48% of $ETCHY burned, 10.4% bridged to Bitcoin.
-Likes: 129 | RTs: 29 | Replies: 26
-[View tweet](https://x.com/EtchydotFun/status/2134218328537182658)
+*Pumpfun wallet intel; Base recapitalizes community tokens*
+9. x.com/Pumpfun — Bulk-import up to 1,000 tracked wallets at once and get trade alerts — copy-trading UX as a first-class Pumpfun feature.
+Likes: 293 | RTs: 34 | Replies: 130
+[View tweet](https://x.com/Pumpfun/status/2134359526828597412)
 
-10. x.com/Pumpfun — Of the top 25 open $ANT perps on Pumpfun, only one trader is long — crowded short into Anthropic's squeeze.
-Likes: 281 | RTs: 13 | Replies: 87
-[View tweet](https://x.com/Pumpfun/status/2134009769220571249)
+10. x.com/jessepollak — Surplus recapitalized its community-launched token into a team-aligned V2; Jesse calls this the path for early-stage tokenization to cross the chasm.
+Likes: 136 | RTs: 14 | Replies: 32
+[View tweet](https://x.com/jessepollak/status/2134683309989073156)
