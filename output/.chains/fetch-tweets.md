@@ -1,46 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-20)*
-_Stocks-onchain still lead — SOL DeFi 8x and $ANT hit $1B volume, Base stuffed iShares into DeFi — while chains race PQ (SOL Feb 2027, Hyperliquid testnet in 16 days). Lowcaps: $USELESS into the top 200 as 2026 still has zero $1B memes; Etchy shipped BTC self-custody._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-21)*
+_Tape is in tokenized stocks (USDY instant, $NVDAx 250k holders) and Base's Quadra; 2026 still has zero $1B memes while PumpFun burns $525M and PQ now stalls ICP's DEX._
 
-*Solana DeFi 8x on stocks; Base lists iShares*
-1. x.com/solana — Tokenized stocks inside Solana DeFi apps grew nearly 8x this year — the tape is in the apps, not just the wrappers.
-Likes: 697 | RTs: 90 | Replies: 148
-[View tweet](https://x.com/solana/status/2134497209186144751)
+*USDY goes instant; $NVDAx hits 250k holders*
+1. x.com/Ondo — Instant mint/redeem for USDY on Solana — the most-held tokenized T-bill now behaves like a money-market, not a locked receipt.
+Likes: 385 | RTs: 46 | Replies: 129
+[View tweet](https://x.com/Ondo/status/2135022434273378789)
 
-2. x.com/solana — Same week: Payward opened xStocks private markets ($1B+ target), Raydium crossed $10B tokenized-equity volume, Backpack's $ANT printed $1B volume in a month.
-Likes: 473 | RTs: 97 | Replies: 117
-[View tweet](https://x.com/solana/status/2134650036814488064)
+2. x.com/solana — $NVDAx is the first tokenized stock on Solana to 250k holders — distribution catching up to the volume narrative.
+Likes: 209 | RTs: 27 | Replies: 56
+[View tweet](https://x.com/solana/status/2135039117264298228)
 
-3. x.com/base — 11 iShares ETF stocks live, 95 more names (Figma, Ford), $GOOGLc joined the $1B B20 club, and more than half of Coinbase's $66.7M stock book is already in DeFi.
-Likes: 357 | RTs: 51 | Replies: 93
-[View tweet](https://x.com/base/status/2134241054282953174)
+*2026 still has no $1B meme — PumpFun keeps burning*
+3. x.com/BullTheoryio — Adds the PumpFun graveyard: 79% of tokens never trade after day 1, on top of DWF's 0 $1B-in-2026 print. Retail is not rotating back.
+Likes: 413 | RTs: 44 | Replies: 72
+[View tweet](https://x.com/BullTheoryio/status/2135056774025896333)
 
-*PQ race: SOL pulls consensus to Feb 2027*
-4. x.com/solana — Core devs now target February 2027 for both post-quantum signatures and consensus safety — a month earlier on assets, nine months earlier on finality. PQC multisig already on mainnet.
-Likes: 464 | RTs: 88 | Replies: 90
-[View tweet](https://x.com/solana/status/2134683681398612105)
+4. x.com/PumpfunEco — $3.0M of $PUMP burned this week; $525M lifetime, 31.6% of circulating gone — harvest continues with the $1B pipeline empty.
+Likes: 76 | RTs: 7 | Replies: 22
+[View tweet](https://x.com/PumpfunEco/status/2135062801492140091)
 
-5. x.com/Markets_xyz — Hyperliquid shipped SLH-DSA post-quantum signatures on HyperCore testnet 16 days after the Q1 2027 target — bind a second key, keep the same address.
-Likes: 246 | RTs: 44 | Replies: 22
-[View tweet](https://x.com/Markets_xyz/status/2134687725798506557)
+*Base Quadra ATH; RH bid is an NFT mint*
+5. x.com/stitchdegen — Quadra (stock-paired launchpad on Base) printed a ~$4M ATH: 1,600 tokens, $1.81M 24h vol, $1.1M cumulative stock-pair volume.
+Likes: 92 | RTs: 18 | Replies: 32
+[View tweet](https://x.com/stitchdegen/status/2135038084513456622)
 
-*$USELESS hits top 200; 2026 still has no $1B meme*
-6. x.com/Cointelegraph — DWF: zero memecoins launched in 2026 have reached $1B. 2024 had ten.
-Likes: 520 | RTs: 49 | Replies: 132
-[View tweet](https://x.com/Cointelegraph/status/2134370885003874767)
+6. x.com/jessepollak — KakaoPay KRW stablecoin is coming onchain to Base — first named Asian fiat rail on the chain.
+Likes: 105 | RTs: 14 | Replies: 19
+[View tweet](https://x.com/jessepollak/status/2135064951949856976)
 
-7. x.com/coingecko — $USELESS pumped 73.3% this week to $130M and broke into the top 200 by market cap — the cycle's leftover meme still printing.
-Likes: 437 | RTs: 60 | Replies: 82
-[View tweet](https://x.com/coingecko/status/2134639021104001103)
+7. x.com/PrimalsRH — Today's Robinhood Chain attention is a 6,666 NFT whitelist, not a memecoin runner. Checker live.
+Likes: 668 | RTs: 325 | Replies: 501
+[View tweet](https://x.com/PrimalsRH/status/2134959614370160851)
 
-8. x.com/EtchydotFun — Etchy One is live: trade Runes from a Bitcoin wallet with no Etchy-held keys. Old BTC accounts were custodial; this one isn't.
-Likes: 363 | RTs: 105 | Replies: 117
-[View tweet](https://x.com/EtchydotFun/status/2134436332399141049)
+*PQ now blocks other chains' DEX launches*
+8. x.com/dominic_w — ICP's MULTI/DEX is delayed until Solana/Ethereum pick a PQ scheme — chain-key can't upgrade without a target.
+Likes: 289 | RTs: 59 | Replies: 18
+[View tweet](https://x.com/dominic_w/status/2135058149015200019)
 
-*Pumpfun wallet intel; Base recapitalizes community tokens*
-9. x.com/Pumpfun — Bulk-import up to 1,000 tracked wallets at once and get trade alerts — copy-trading UX as a first-class Pumpfun feature.
-Likes: 293 | RTs: 34 | Replies: 130
-[View tweet](https://x.com/Pumpfun/status/2134359526828597412)
-
-10. x.com/jessepollak — Surplus recapitalized its community-launched token into a team-aligned V2; Jesse calls this the path for early-stage tokenization to cross the chasm.
-Likes: 136 | RTs: 14 | Replies: 32
-[View tweet](https://x.com/jessepollak/status/2134683309989073156)
+9. x.com/Cryptic_Web3 — Ethereum's next PQ step is address-preserving migration (EIP-8141 + two new proposals) — same address, old keys retired.
+Likes: 166 | RTs: 7 | Replies: 7
+[View tweet](https://x.com/Cryptic_Web3/status/2135070991688597892)

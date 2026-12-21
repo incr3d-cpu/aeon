@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-20T17:49:49Z",
+  "last_analyzed": "2026-12-21T19:33:52Z",
   "quality_score": 4,
-  "assessment": "Verified same-day roundup: linked posts, volumes, and the stocks-onchain versus thin-meme read match live sources and the desk's priorities.",
+  "assessment": "Same-day digest with real tweet IDs, engagement, and figures that check out; useful on dead meme demand, Quadra, and Robinhood-as-NFT, short of a blunt first/not-first lowcap call.",
   "flags": [],
   "avg_score": 3.9,
   "history": [
-    {
-      "date": "2026-11-19",
-      "score": 4,
-      "ts": "2026-11-19T21:08:39Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-20",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-20",
       "score": 4,
       "ts": "2026-12-20T17:49:49Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-21",
+      "score": 4,
+      "ts": "2026-12-21T19:33:52Z",
       "harness": "grok"
     }
   ]
