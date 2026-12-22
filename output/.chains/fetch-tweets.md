@@ -1,42 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-21)*
-_Tape is in tokenized stocks (USDY instant, $NVDAx 250k holders) and Base's Quadra; 2026 still has zero $1B memes while PumpFun burns $525M and PQ now stalls ICP's DEX._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-22)*
+_PQ left the research pile — ETH designs private AA, Solana already has testnet txs, Robinhood hardens custody in Q1, and Claude's Zcash note sent $ZEC +20% while trenches bid $neet back to $30M._
 
-*USDY goes instant; $NVDAx hits 250k holders*
-1. x.com/Ondo — Instant mint/redeem for USDY on Solana — the most-held tokenized T-bill now behaves like a money-market, not a locked receipt.
-Likes: 385 | RTs: 46 | Replies: 129
-[View tweet](https://x.com/Ondo/status/2135022434273378789)
+*PQ is a product race now*
+1. x.com/VitalikButerin — One policy can rotate keys across every ETH account and privacy-note without linking them; private AA lands with EIP-8288, PQ-native.
+Likes: 1497 | RTs: 206 | Replies: 195
+[View tweet](https://x.com/VitalikButerin/status/2135383223748407527)
 
-2. x.com/solana — $NVDAx is the first tokenized stock on Solana to 250k holders — distribution catching up to the volume narrative.
-Likes: 209 | RTs: 27 | Replies: 56
-[View tweet](https://x.com/solana/status/2135039117264298228)
+2. x.com/solana — Post-quantum transactions already live on Solana public testnet after ~2 years of prep — not a 2027 slide.
+Likes: 412 | RTs: 77 | Replies: 80
+[View tweet](https://x.com/solana/status/2135420193694220533)
 
-*2026 still has no $1B meme — PumpFun keeps burning*
-3. x.com/BullTheoryio — Adds the PumpFun graveyard: 79% of tokens never trade after day 1, on top of DWF's 0 $1B-in-2026 print. Retail is not rotating back.
-Likes: 413 | RTs: 44 | Replies: 72
-[View tweet](https://x.com/BullTheoryio/status/2135056774025896333)
+3. x.com/RobinhoodCrypto — By Q1 2027, BTC/ETH on the platform move to unexposed-pubkey addresses; RH Chain waits on ETH/Arbitrum; 100% of assets targeted quantum-resistant by EOY 2027.
+Likes: 220 | RTs: 28 | Replies: 34
+[View tweet](https://x.com/RobinhoodCrypto/status/2135441141482786997)
 
-4. x.com/PumpfunEco — $3.0M of $PUMP burned this week; $525M lifetime, 31.6% of circulating gone — harvest continues with the $1B pipeline empty.
-Likes: 76 | RTs: 7 | Replies: 22
-[View tweet](https://x.com/PumpfunEco/status/2135062801492140091)
+*Claude just put Zcash on the tape*
+4. x.com/WatcherGuru — Anthropic published AI research on cryptography upgrades for Bitcoin and other chains, including quantum-attack defenses.
+Likes: 1231 | RTs: 162 | Replies: 123
+[View tweet](https://x.com/WatcherGuru/status/2135474699631309188)
 
-*Base Quadra ATH; RH bid is an NFT mint*
-5. x.com/stitchdegen — Quadra (stock-paired launchpad on Base) printed a ~$4M ATH: 1,600 tokens, $1.81M 24h vol, $1.1M cumulative stock-pair volume.
-Likes: 92 | RTs: 18 | Replies: 32
-[View tweet](https://x.com/stitchdegen/status/2135038084513456622)
+5. x.com/WatcherGuru — Claude called Zcash "perhaps the most sophisticated cryptography ever deployed"; $ZEC +20% to $729.
+Likes: 434 | RTs: 70 | Replies: 77
+[View tweet](https://x.com/WatcherGuru/status/2135479030787022946)
 
-6. x.com/jessepollak — KakaoPay KRW stablecoin is coming onchain to Base — first named Asian fiat rail on the chain.
-Likes: 105 | RTs: 14 | Replies: 19
-[View tweet](https://x.com/jessepollak/status/2135064951949856976)
+*Trench bid: $neet reclaim, $ETCHY still paying*
+6. x.com/PumpfunEco — $neet reclaimed a $30M market cap, 85% below ATH — a 2024 leftover still printing in a year with zero $1B memes.
+Likes: 242 | RTs: 20 | Replies: 27
+[View tweet](https://x.com/PumpfunEco/status/2135386180346851399)
 
-7. x.com/PrimalsRH — Today's Robinhood Chain attention is a 6,666 NFT whitelist, not a memecoin runner. Checker live.
-Likes: 668 | RTs: 325 | Replies: 501
-[View tweet](https://x.com/PrimalsRH/status/2134959614370160851)
+7. x.com/EtchydotFun — Day 71: $154M lifetime volume, 11.59 BTC paid out, 12.83% of $ETCHY burned, 10.8% bridged to Bitcoin.
+Likes: 165 | RTs: 52 | Replies: 24
+[View tweet](https://x.com/EtchydotFun/status/2135323048857293067)
 
-*PQ now blocks other chains' DEX launches*
-8. x.com/dominic_w — ICP's MULTI/DEX is delayed until Solana/Ethereum pick a PQ scheme — chain-key can't upgrade without a target.
-Likes: 289 | RTs: 59 | Replies: 18
-[View tweet](https://x.com/dominic_w/status/2135058149015200019)
+8. x.com/stitchdegen — $GRINCH has a Dec 23 documentary catalyst (Between Breaths worldwide) but the deployer is tied to 94+ prior launches and ~23% of supply was scooped at launch.
+Likes: 94 | RTs: 8 | Replies: 31
+[View tweet](https://x.com/stitchdegen/status/2135407910763348392)
 
-9. x.com/Cryptic_Web3 — Ethereum's next PQ step is address-preserving migration (EIP-8141 + two new proposals) — same address, old keys retired.
-Likes: 166 | RTs: 7 | Replies: 7
-[View tweet](https://x.com/Cryptic_Web3/status/2135070991688597892)
+*Base turns credit into collateral; RH infra tests $WALLET*
+9. x.com/base — 3F is live: tokenized credit funds (FalconX credit, mGLO) can now be used as loan collateral on Base.
+Likes: 104 | RTs: 27 | Replies: 28
+[View tweet](https://x.com/base/status/2135471456859590666)
+
+10. x.com/DefinitiveFi — Used $WALLET as the test asset for a Base→Robinhood Chain limit-order fill — infra picking a RH lowcap 9 days before RH gas sponsorship expires.
+Likes: 104 | RTs: 22 | Replies: 42
+[View tweet](https://x.com/DefinitiveFi/status/2135465441879527752)

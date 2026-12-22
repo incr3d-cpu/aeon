@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-21T19:33:52Z",
-  "quality_score": 4,
-  "assessment": "Same-day digest with real tweet IDs, engagement, and figures that check out; useful on dead meme demand, Quadra, and Robinhood-as-NFT, short of a blunt first/not-first lowcap call.",
+  "last_analyzed": "2026-12-22T21:03:57Z",
+  "quality_score": 3,
+  "assessment": "Same-day digest with real tweet IDs, links, and mostly accurate stats, but the $neet line misreads an 85% move to ATH as 85% below ATH and a few causal or route claims sit outside the posts.",
   "flags": [],
-  "avg_score": 3.9,
+  "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-20",
-      "score": 4,
-      "ts": "2026-11-20T18:27:06Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-21",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-21",
       "score": 4,
       "ts": "2026-12-21T19:33:52Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-22",
+      "score": 3,
+      "ts": "2026-12-22T21:03:57Z",
       "harness": "grok"
     }
   ]
