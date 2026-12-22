@@ -1,5 +1,12 @@
-The heartbeat skill is the ambient fleet check (empty selector). I'll read memory, cron state, and the skill schedule, then regenerate the status page.Fleet state is in. Next I’ll confirm open PRs and issues, then write today’s status page. The stalled-PR finding was already logged in the last 48 hours, so I will not notify again if it is unchanged.Four Dependabot PRs are still stalled, and that finding is already in the last 48 hours of logs, so this run updates the status page and the log without sending another notification. Heartbeat and fetch-tweets are healthy.**Overall:** 🟡 WATCH. `STATUS_PAGE=WATCH` written to `docs/status.md` at 2026-12-21 09:48 UTC. Notification skipped because the same stalled PRs were already logged within the last 48 hours.
+The heartbeat skill is the ambient fleet check. I'll read memory, cron state, and the skill config, then run the checks.Fleet state is present and recent. Next I’ll check PRs, issues, recent logs, and the current status page.Four Dependabot PRs are still stalled, and that same set was logged yesterday, so this run updates the status page and the log without sending another notification.🟡 WATCH. Four Dependabot PRs are still stalled, and the notification was skipped because the same set was logged within the last 48 hours.
 
-🟡 STALLED: PR #6 (webhook deps), PR #7 (github-actions), PR #8 (mcp-server deps), PR #10 (dashboard deps). All four are Dependabot PRs last updated 2026-12-01 and quiet for about 467–469 hours.
+P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-21 09:49 UTC (~30h, inside the 36h self-check). `fetch-tweets` last succeeded 2026-12-21 19:33 UTC (~20h, inside 48h). No urgent issues, and no flagged memory items.
 
-P0 is clear. No failed, stuck, or chronic skills. The heartbeat last succeeded 2026-12-20 13:15 UTC (about 21 hours ago, under the 36-hour self-check). `fetch-tweets` last succeeded 2026-12-20 17:49 UTC (about 16 hours ago, under the 48-hour cron window). No urgent issues. No flagged memory items. The next scheduled run is `fetch-tweets` at 17:00 UTC.
+Stalled PRs, quiet ~497–499h, last touched 2026-12-01:
+
+- #6 webhook deps
+- #7 github-actions
+- #8 mcp-server deps
+- #10 dashboard deps
+
+`docs/status.md` is updated (STATUS_PAGE=WATCH). Next scheduled run is `fetch-tweets` at 17:00 UTC. Logged to `memory/logs/2026-12-22.md`.
