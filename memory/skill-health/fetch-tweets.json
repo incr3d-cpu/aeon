@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-22T21:03:57Z",
-  "quality_score": 3,
-  "assessment": "Same-day digest with real tweet IDs, links, and mostly accurate stats, but the $neet line misreads an 85% move to ATH as 85% below ATH and a few causal or route claims sit outside the posts.",
+  "last_analyzed": "2026-12-23T20:18:38Z",
+  "quality_score": 4,
+  "assessment": "Nine 2026-12-23 tweet links, counts, and the Qavvi risk details check out and fit the lowcap desk, but the lede overstates EthBench as AI writing the Q1 2027 PQ upgrade.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-21",
-      "score": 4,
-      "ts": "2026-11-21T20:50:25Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-22",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-22",
       "score": 3,
       "ts": "2026-12-22T21:03:57Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-23",
+      "score": 4,
+      "ts": "2026-12-23T20:18:38Z",
       "harness": "grok"
     }
   ]

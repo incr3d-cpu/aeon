@@ -1,46 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-22)*
-_PQ left the research pile — ETH designs private AA, Solana already has testnet txs, Robinhood hardens custody in Q1, and Claude's Zcash note sent $ZEC +20% while trenches bid $neet back to $30M._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-23)*
+_PQ went from roadmap to product — EthBench puts AI on ETH's Q1 2027 upgrade, tokenized stocks just lapped altcoin volume, and the trench bid is Qavvi on Solana plus $WALLET on Robinhood._
 
-*PQ is a product race now*
-1. x.com/VitalikButerin — One policy can rotate keys across every ETH account and privacy-note without linking them; private AA lands with EIP-8288, PQ-native.
-Likes: 1497 | RTs: 206 | Replies: 195
-[View tweet](https://x.com/VitalikButerin/status/2135383223748407527)
+*EthBench: AI is writing the PQ upgrade*
+1. x.com/AshCrypto — Claude Fable 5.2 already clears 40/63 protocol coding tasks; EF is using that to pull quantum-resistant txs toward Q1 2027.
+Likes: 855 | RTs: 88 | Replies: 55
+[View tweet](https://x.com/AshCrypto/status/2135789445517648244)
 
-2. x.com/solana — Post-quantum transactions already live on Solana public testnet after ~2 years of prep — not a 2027 slide.
-Likes: 412 | RTs: 77 | Replies: 80
-[View tweet](https://x.com/solana/status/2135420193694220533)
+2. x.com/scottmelker — EthBench is 17 models vs 195 custom protocol specs across 5 clients; security and post-quantum suites are next, not a blog post.
+Likes: 88 | RTs: 10 | Replies: 5
+[View tweet](https://x.com/scottmelker/status/2135771429886988559)
 
-3. x.com/RobinhoodCrypto — By Q1 2027, BTC/ETH on the platform move to unexposed-pubkey addresses; RH Chain waits on ETH/Arbitrum; 100% of assets targeted quantum-resistant by EOY 2027.
-Likes: 220 | RTs: 28 | Replies: 34
-[View tweet](https://x.com/RobinhoodCrypto/status/2135441141482786997)
+*Tokenized stocks lapped altcoin volume*
+3. x.com/cryptojack — Glassnode: tokenized stock futures volume has overtaken the combined volume of all altcoins in under a year.
+Likes: 89 | RTs: 14 | Replies: 16
+[View tweet](https://x.com/cryptojack/status/2135792658266108166)
 
-*Claude just put Zcash on the tape*
-4. x.com/WatcherGuru — Anthropic published AI research on cryptography upgrades for Bitcoin and other chains, including quantum-attack defenses.
-Likes: 1231 | RTs: 162 | Replies: 123
-[View tweet](https://x.com/WatcherGuru/status/2135474699631309188)
+4. x.com/birdeye_data — SOL −53.5% on the year while RWAs 2.2× to $3.2B and tokenized stocks 3.2× to $630.5M; $7.4B of that stock volume was memecoins paired against stocks.
+Likes: 28 | RTs: 10 | Replies: 8
+[View tweet](https://x.com/birdeye_data/status/2135738242205135215)
 
-5. x.com/WatcherGuru — Claude called Zcash "perhaps the most sophisticated cryptography ever deployed"; $ZEC +20% to $729.
-Likes: 434 | RTs: 70 | Replies: 77
-[View tweet](https://x.com/WatcherGuru/status/2135479030787022946)
+*Base recap vs RH 2027 positioning*
+5. x.com/base — Year-in-review is the product: B20 (native stocks/stables), validity txs, then Denim at 200ms — five blocks a second. Bio still says they're exploring a network token.
+Likes: 143 | RTs: 31 | Replies: 57
+[View tweet](https://x.com/base/status/2135815283365281882)
 
-*Trench bid: $neet reclaim, $ETCHY still paying*
-6. x.com/PumpfunEco — $neet reclaimed a $30M market cap, 85% below ATH — a 2024 leftover still printing in a year with zero $1B memes.
-Likes: 242 | RTs: 20 | Replies: 27
-[View tweet](https://x.com/PumpfunEco/status/2135386180346851399)
+6. x.com/justdream — Vlad Tenev named Institutional Leader of the Year as he, Kerbrat and Robinhood prep Robinhood Chain for 2027 — the bid is 2027 rails, not a 2026 memecoin tape.
+Likes: 351 | RTs: 56 | Replies: 6
+[View tweet](https://x.com/justdream/status/2135812869044293693)
 
-7. x.com/EtchydotFun — Day 71: $154M lifetime volume, 11.59 BTC paid out, 12.83% of $ETCHY burned, 10.8% bridged to Bitcoin.
-Likes: 165 | RTs: 52 | Replies: 24
-[View tweet](https://x.com/EtchydotFun/status/2135323048857293067)
+7. x.com/PancakeChad83 — RH Chain ToS 5.4 bans copying names/logos without permission; DefinitiveFi using the Wallet mark is being read as $WALLET leaving stealth.
+Likes: 54 | RTs: 7 | Replies: 1
+[View tweet](https://x.com/PancakeChad83/status/2135778329701621853)
 
-8. x.com/stitchdegen — $GRINCH has a Dec 23 documentary catalyst (Between Breaths worldwide) but the deployer is tied to 94+ prior launches and ~23% of supply was scooped at launch.
-Likes: 94 | RTs: 8 | Replies: 31
-[View tweet](https://x.com/stitchdegen/status/2135407910763348392)
+*Trench bid: Qavvi (PQ) and Pumpfun prize money*
+8. x.com/stitchdegen — Qavvi at ~$800k: SIMD-0674 passed Solana test vectors, but PQ only covers the verification layer (final sig still Ed25519) and a 5.49% connected holder cluster is the risk.
+Likes: 60 | RTs: 6 | Replies: 21
+[View tweet](https://x.com/stitchdegen/status/2135795170373472537)
 
-*Base turns credit into collateral; RH infra tests $WALLET*
-9. x.com/base — 3F is live: tokenized credit funds (FalconX credit, mGLO) can now be used as loan collateral on Base.
-Likes: 104 | RTs: 27 | Replies: 28
-[View tweet](https://x.com/base/status/2135471456859590666)
-
-10. x.com/DefinitiveFi — Used $WALLET as the test asset for a Base→Robinhood Chain limit-order fill — infra picking a RH lowcap 9 days before RH gas sponsorship expires.
-Likes: 104 | RTs: 22 | Replies: 42
-[View tweet](https://x.com/DefinitiveFi/status/2135465441879527752)
+9. x.com/Pumpfun — $1M Christmas Comp still live: ~$16k PnL clears Top 30 for $10k. Trenches are being paid to stay, not rotating.
+Likes: 184 | RTs: 20 | Replies: 65
+[View tweet](https://x.com/Pumpfun/status/2135773473016602756)
