@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-23T20:18:38Z",
+  "last_analyzed": "2026-12-24T20:00:04Z",
   "quality_score": 4,
-  "assessment": "Nine 2026-12-23 tweet links, counts, and the Qavvi risk details check out and fit the lowcap desk, but the lede overstates EthBench as AI writing the Q1 2027 PQ upgrade.",
+  "assessment": "Verified 2026-12-24 tape: tweet IDs, counts, and claims match live posts, but headlines run ahead of the desk (no CAs, no bull/bear, thin first/not-first) so it is useful rather than actionable.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-22",
-      "score": 4,
-      "ts": "2026-11-22T21:14:28Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-23",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-23",
       "score": 4,
       "ts": "2026-12-23T20:18:38Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-24",
+      "score": 4,
+      "ts": "2026-12-24T20:00:04Z",
       "harness": "grok"
     }
   ]

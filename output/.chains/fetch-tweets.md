@@ -1,42 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-23)*
-_PQ went from roadmap to product — EthBench puts AI on ETH's Q1 2027 upgrade, tokenized stocks just lapped altcoin volume, and the trench bid is Qavvi on Solana plus $WALLET on Robinhood._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-24)*
+_Christmas Eve is a product tape — Solana lists US hospitals, Jesse names Quadra, $WALLET is already routing RH swaps, and the SEC cited Ondo 10 times on Rule 611._
 
-*EthBench: AI is writing the PQ upgrade*
-1. x.com/AshCrypto — Claude Fable 5.2 already clears 40/63 protocol coding tasks; EF is using that to pull quantum-resistant txs toward Q1 2027.
-Likes: 855 | RTs: 88 | Replies: 55
-[View tweet](https://x.com/AshCrypto/status/2135789445517648244)
+*Hospital RE listed on Solana; Alpenglow already live*
+1. x.com/solana — GetStake (2M users, 170 countries) listed four US hospital properties on Solana from $500 — first tokenized healthcare RE, not another T-bill wrapper.
+Likes: 729 | RTs: 115 | Replies: 93
+[View tweet](https://x.com/solana/status/2136040509886132289)
 
-2. x.com/scottmelker — EthBench is 17 models vs 195 custom protocol specs across 5 clients; security and post-quantum suites are next, not a blog post.
-Likes: 88 | RTs: 10 | Replies: 5
-[View tweet](https://x.com/scottmelker/status/2135771429886988559)
+2. x.com/bw_solana — Anza Christmas dump: Alpenglow live (12.8s → ~150ms), PQ cluster already at 21k TPS on ML-DSA-44, mainnet PQ signatures teed for 2027.
+Likes: 122 | RTs: 25 | Replies: 28
+[View tweet](https://x.com/bw_solana/status/2136147099846693025)
 
-*Tokenized stocks lapped altcoin volume*
-3. x.com/cryptojack — Glassnode: tokenized stock futures volume has overtaken the combined volume of all altcoins in under a year.
-Likes: 89 | RTs: 14 | Replies: 16
-[View tweet](https://x.com/cryptojack/status/2135792658266108166)
+*Jesse names Quadra — Base's stock-launchpad bid*
+3. x.com/jessepollak — Named Quadra in public — "start to break out" after a 3 AM call with the founder. First official Base blessing for the stock-paired launchpad.
+Likes: 127 | RTs: 27 | Replies: 25
+[View tweet](https://x.com/jessepollak/status/2136152641331933447)
 
-4. x.com/birdeye_data — SOL −53.5% on the year while RWAs 2.2× to $3.2B and tokenized stocks 3.2× to $630.5M; $7.4B of that stock volume was memecoins paired against stocks.
-Likes: 28 | RTs: 10 | Replies: 8
-[View tweet](https://x.com/birdeye_data/status/2135738242205135215)
+4. x.com/iruletrenches — Frames Quadra as Base's two-year stack in one product (B20, stock pairs, agents); $O1 still ~100x the market cap after blowing up.
+Likes: 103 | RTs: 22 | Replies: 26
+[View tweet](https://x.com/iruletrenches/status/2136104078824645086)
 
-*Base recap vs RH 2027 positioning*
-5. x.com/base — Year-in-review is the product: B20 (native stocks/stables), validity txs, then Denim at 200ms — five blocks a second. Bio still says they're exploring a network token.
-Likes: 143 | RTs: 31 | Replies: 57
-[View tweet](https://x.com/base/status/2135815283365281882)
+*$WALLET is routing RH swaps now*
+5. x.com/DefinitiveFi — WBTC on Arbitrum → $WALLET on Robinhood Chain filled in 1.5 seconds. Infra is using the lowcap as the destination asset.
+Likes: 119 | RTs: 31 | Replies: 36
+[View tweet](https://x.com/DefinitiveFi/status/2136175109258006687)
 
-6. x.com/justdream — Vlad Tenev named Institutional Leader of the Year as he, Kerbrat and Robinhood prep Robinhood Chain for 2027 — the bid is 2027 rails, not a 2026 memecoin tape.
-Likes: 351 | RTs: 56 | Replies: 6
-[View tweet](https://x.com/justdream/status/2135812869044293693)
+6. x.com/Pipsurfer369 — A HYDX→USDG swap with no $WALLET intent still routed 33.33% through $WALLET via LI.FI — the token is already intermediate liquidity.
+Likes: 98 | RTs: 23 | Replies: 12
+[View tweet](https://x.com/Pipsurfer369/status/2136156458848829511)
 
-7. x.com/PancakeChad83 — RH Chain ToS 5.4 bans copying names/logos without permission; DefinitiveFi using the Wallet mark is being read as $WALLET leaving stealth.
-Likes: 54 | RTs: 7 | Replies: 1
-[View tweet](https://x.com/PancakeChad83/status/2135778329701621853)
+7. x.com/RobinhoodCrypto — $63B+ in perps volume through Lighter on Robinhood Chain since launch; Wallet traders can 3x Lighter points with stock-token margin.
+Likes: 247 | RTs: 26 | Replies: 43
+[View tweet](https://x.com/RobinhoodCrypto/status/2135730647624777939)
 
-*Trench bid: Qavvi (PQ) and Pumpfun prize money*
-8. x.com/stitchdegen — Qavvi at ~$800k: SIMD-0674 passed Solana test vectors, but PQ only covers the verification layer (final sig still Ed25519) and a 5.49% connected holder cluster is the risk.
-Likes: 60 | RTs: 6 | Replies: 21
-[View tweet](https://x.com/stitchdegen/status/2135795170373472537)
+*SEC unblocks tokenized stocks; STRK is the PQ ticker*
+8. x.com/Ondo — SEC repealed Rule 611 and cited Ondo 10 times. Tokenized equities can keep NBBO pricing with more onchain execution flexibility.
+Likes: 303 | RTs: 33 | Replies: 21
+[View tweet](https://x.com/Ondo/status/2136135337155989999)
 
-9. x.com/Pumpfun — $1M Christmas Comp still live: ~$16k PnL clears Top 30 for $10k. Trenches are being paid to stay, not rotating.
-Likes: 184 | RTs: 20 | Replies: 65
-[View tweet](https://x.com/Pumpfun/status/2135773473016602756)
+9. x.com/CoinMarketCap — $STRK +125% from the December low on a Bitcoin-miners-secure-a-PQ-L1 story. The PQ narrative rotated from roadmaps into a ticker.
+Likes: 89 | RTs: 14 | Replies: 37
+[View tweet](https://x.com/CoinMarketCap/status/2136152476566831534)
