@@ -1,5 +1,14 @@
-I'll run the ambient fleet check: read memory and cron state, then regenerate the public status page.Stalled Dependabot PRs are still the only watch item, and they were already logged yesterday, so I will refresh the status page and skip a duplicate notification.**STATUS_PAGE=WATCH** — wrote `docs/status.md`. Notification skipped (dedup).
+I'll run the ambient heartbeat: read fleet memory and cron state, then regenerate the status page.Stalled dependabot PRs are still the only watch item. Same four as the last two days, so I’ll refresh the status page and log them without sending another notification.🟡 WATCH. Status page regenerated. Notification skipped (same four stalled PRs already logged in the last 48h).
 
-🟡 **STALLED:** PR #6 (webhook deps), PR #7 (github-actions), PR #8 (mcp-server deps), PR #10 (dashboard deps) — last updated 2026-12-01, quiet ~520–522h. Same four PRs are in the 2026-12-22 log.
+**P0** is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-23 14:49 UTC (~23h, under the 36h self-check). `fetch-tweets` last succeeded 2026-12-23 20:18 UTC (~18h, inside 2× its daily interval).
 
-P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-22 15:35 UTC (~23h). No urgent issues. No flagged memory items. `fetch-tweets` last succeeded 2026-12-22 21:04 UTC (~18h, inside 2× its daily interval). Next scheduled run is `fetch-tweets` at 17:00 UTC.
+**P1** — four Dependabot PRs are still open and quiet ~544–546h:
+
+- PR #6 webhook deps (updated 2026-12-01 21:44 UTC)
+- PR #7 github-actions (updated 2026-12-01 22:33 UTC)
+- PR #8 mcp-server deps (updated 2026-12-01 21:31 UTC)
+- PR #10 dashboard deps (updated 2026-12-01 20:21 UTC)
+
+No urgent issues. Open issue #5 (`health: fetch-tweets`) has no labels. No flagged memory items. No token report, so the Token pulse section stays off the page.
+
+`STATUS_PAGE=WATCH` — wrote `docs/status.md`. Next scheduled run: `fetch-tweets` at 17:00 UTC.
