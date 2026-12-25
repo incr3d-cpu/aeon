@@ -1,14 +1,7 @@
-I'll run the ambient heartbeat: read fleet memory and cron state, then regenerate the status page.Stalled dependabot PRs are still the only watch item. Same four as the last two days, so I’ll refresh the status page and log them without sending another notification.🟡 WATCH. Status page regenerated. Notification skipped (same four stalled PRs already logged in the last 48h).
+I'll run the ambient fleet check: read memory and recent logs, then cron state, issues, and the skill schedule.Fleet state is present and several skills have completed runs. Next I’ll read the last two logs, open PRs and issues, and the current status page.Stalled dependabot PRs are the only finding, and they were already logged in the last 48 hours, so I’ll refresh the status page and skip a duplicate notification.🟡 WATCH · STATUS_PAGE=WATCH
 
-**P0** is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-23 14:49 UTC (~23h, under the 36h self-check). `fetch-tweets` last succeeded 2026-12-23 20:18 UTC (~18h, inside 2× its daily interval).
+P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-24 14:13 UTC (~21h). `fetch-tweets` last succeeded 2026-12-24 20:00 UTC (~15h). No urgent issues and no flagged memory items.
 
-**P1** — four Dependabot PRs are still open and quiet ~544–546h:
+🟡 STALLED: PR #6 (webhook deps), #7 (github-actions), #8 (mcp-server deps), and #10 (dashboard deps) are still quiet ~564–567h (last update 2026-12-01). Same four PRs were logged 2026-12-24 14:12 UTC, so the notification was skipped.
 
-- PR #6 webhook deps (updated 2026-12-01 21:44 UTC)
-- PR #7 github-actions (updated 2026-12-01 22:33 UTC)
-- PR #8 mcp-server deps (updated 2026-12-01 21:31 UTC)
-- PR #10 dashboard deps (updated 2026-12-01 20:21 UTC)
-
-No urgent issues. Open issue #5 (`health: fetch-tweets`) has no labels. No flagged memory items. No token report, so the Token pulse section stays off the page.
-
-`STATUS_PAGE=WATCH` — wrote `docs/status.md`. Next scheduled run: `fetch-tweets` at 17:00 UTC.
+Wrote `docs/status.md` and `memory/logs/2026-12-25.md`. Next scheduled run: `fetch-tweets` at 17:00 UTC.
