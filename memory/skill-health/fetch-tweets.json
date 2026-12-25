@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-24T20:00:04Z",
+  "last_analyzed": "2026-12-25T17:30:29Z",
   "quality_score": 4,
-  "assessment": "Verified 2026-12-24 tape: tweet IDs, counts, and claims match live posts, but headlines run ahead of the desk (no CAs, no bull/bear, thin first/not-first) so it is useful rather than actionable.",
+  "assessment": "All nine tweet IDs, engagement counts, and cited figures match live Dec 24–25 posts, and the digest is tight and usable, with mild overclaims ('only lowcaps,' 'last 2024,' SBI-exit gloss) and no first/not-first filter on the narrative bids.",
   "flags": [],
   "avg_score": 3.87,
   "history": [
-    {
-      "date": "2026-11-23",
-      "score": 4,
-      "ts": "2026-11-23T21:46:26Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-25",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-24",
       "score": 4,
       "ts": "2026-12-24T20:00:04Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-25",
+      "score": 4,
+      "ts": "2026-12-25T17:30:29Z",
       "harness": "grok"
     }
   ]

@@ -1,42 +1,42 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-24)*
-_Christmas Eve is a product tape — Solana lists US hospitals, Jesse names Quadra, $WALLET is already routing RH swaps, and the SEC cited Ondo 10 times on Rule 611._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-25)*
+_Holiday tape is product, not memes — Solana added 14,200 tokenized-stock wallets while NYSE was shut, Base flipped Solana on DeFi TVL, and the only lowcaps still bid are Quadra, $WALLET, and $NEET._
 
-*Hospital RE listed on Solana; Alpenglow already live*
-1. x.com/solana — GetStake (2M users, 170 countries) listed four US hospital properties on Solana from $500 — first tokenized healthcare RE, not another T-bill wrapper.
-Likes: 729 | RTs: 115 | Replies: 93
-[View tweet](https://x.com/solana/status/2136040509886132289)
+*Tokenized stocks never closed*
+1. x.com/solana — Christmas session added 14,200 tokenized-stock wallets on Solana — 3× BNB, ~19× Base — while TradFi was shut.
+Likes: 379 | RTs: 43 | Replies: 89
+[View tweet](https://x.com/solana/status/2136464381550776560)
 
-2. x.com/bw_solana — Anza Christmas dump: Alpenglow live (12.8s → ~150ms), PQ cluster already at 21k TPS on ML-DSA-44, mainnet PQ signatures teed for 2027.
-Likes: 122 | RTs: 25 | Replies: 28
-[View tweet](https://x.com/bw_solana/status/2136147099846693025)
+2. x.com/world_xyz — TradFi closed; $NVDA up/down markets stayed live on Solana as a prediction-market tape.
+Likes: 172 | RTs: 10 | Replies: 39
+[View tweet](https://x.com/world_xyz/status/2136217114809872870)
 
-*Jesse names Quadra — Base's stock-launchpad bid*
-3. x.com/jessepollak — Named Quadra in public — "start to break out" after a 3 AM call with the founder. First official Base blessing for the stock-paired launchpad.
-Likes: 127 | RTs: 27 | Replies: 25
-[View tweet](https://x.com/jessepollak/status/2136152641331933447)
+*Christmas lowcap bid: Quadra, $WALLET, $NEET*
+3. x.com/iruletrenches — Hasn't sold a coin; frames Quadra at $2m as mispriced vs $O1's $800m print and calls 7–8fig Base PnL back in Q1 2027.
+Likes: 138 | RTs: 11 | Replies: 33
+[View tweet](https://x.com/iruletrenches/status/2136418345016762770)
 
-4. x.com/iruletrenches — Frames Quadra as Base's two-year stack in one product (B20, stock pairs, agents); $O1 still ~100x the market cap after blowing up.
-Likes: 103 | RTs: 22 | Replies: 26
-[View tweet](https://x.com/iruletrenches/status/2136104078824645086)
+4. x.com/JJcycles — $WALLET breakout has no resistance between $25m and $50m — the Christmas continuation case.
+Likes: 92 | RTs: 6 | Replies: 8
+[View tweet](https://x.com/JJcycles/status/2136430413946200425)
 
-*$WALLET is routing RH swaps now*
-5. x.com/DefinitiveFi — WBTC on Arbitrum → $WALLET on Robinhood Chain filled in 1.5 seconds. Infra is using the lowcap as the destination asset.
-Likes: 119 | RTs: 31 | Replies: 36
-[View tweet](https://x.com/DefinitiveFi/status/2136175109258006687)
+5. x.com/cottonxbt — $NEET is the last 2024 OG Solana meme still standing after the rest of the cohort got wiped.
+Likes: 248 | RTs: 52 | Replies: 59
+[View tweet](https://x.com/cottonxbt/status/2136477069534224444)
 
-6. x.com/Pipsurfer369 — A HYDX→USDG swap with no $WALLET intent still routed 33.33% through $WALLET via LI.FI — the token is already intermediate liquidity.
-Likes: 98 | RTs: 23 | Replies: 12
-[View tweet](https://x.com/Pipsurfer369/status/2136156458848829511)
+*Base flipped Solana — agents now pay themselves*
+6. x.com/yike699 — Base apps took $79.6M in 30d (41.6% of ETH-L2 app revenue); DefiLlama now prints Base DeFi TVL $4.18B vs Solana $4.11B.
+Likes: 32 | RTs: 3 | Replies: 13
+[View tweet](https://x.com/yike699/status/2136364150096089445)
 
-7. x.com/RobinhoodCrypto — $63B+ in perps volume through Lighter on Robinhood Chain since launch; Wallet traders can 3x Lighter points with stock-token margin.
-Likes: 247 | RTs: 26 | Replies: 43
-[View tweet](https://x.com/RobinhoodCrypto/status/2135730647624777939)
+7. x.com/Antseed — Agents on Base can x402-top-up their own USDC balance with no account, card, or console — inference settling itself.
+Likes: 101 | RTs: 12 | Replies: 17
+[View tweet](https://x.com/Antseed/status/2136463745526468780)
 
-*SEC unblocks tokenized stocks; STRK is the PQ ticker*
-8. x.com/Ondo — SEC repealed Rule 611 and cited Ondo 10 times. Tokenized equities can keep NBBO pricing with more onchain execution flexibility.
-Likes: 303 | RTs: 33 | Replies: 21
-[View tweet](https://x.com/Ondo/status/2136135337155989999)
+*ETH still shipping through the holiday*
+8. x.com/Cointelegraph — SBI + Startale put yen-backed JPYSC on Ethereum Jan 6 with external-wallet transfers — the yen token leaves SBI's exchange.
+Likes: 220 | RTs: 36 | Replies: 48
+[View tweet](https://x.com/Cointelegraph/status/2136409325933338677)
 
-9. x.com/CoinMarketCap — $STRK +125% from the December low on a Bitcoin-miners-secure-a-PQ-L1 story. The PQ narrative rotated from roadmaps into a ticker.
-Likes: 89 | RTs: 14 | Replies: 37
-[View tweet](https://x.com/CoinMarketCap/status/2136152476566831534)
+9. x.com/ethrex_client — Ethrex v35: 170 GiB full node, 42-min empty-disk sync; Glamsterdam pinned to Jan 26 2027 14:40:23 UTC.
+Likes: 169 | RTs: 13 | Replies: 17
+[View tweet](https://x.com/ethrex_client/status/2136205885424947273)
