@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-25T17:30:29Z",
-  "quality_score": 4,
-  "assessment": "All nine tweet IDs, engagement counts, and cited figures match live Dec 24–25 posts, and the digest is tight and usable, with mild overclaims ('only lowcaps,' 'last 2024,' SBI-exit gloss) and no first/not-first filter on the narrative bids.",
+  "last_analyzed": "2026-12-26T19:28:46Z",
+  "quality_score": 3,
+  "assessment": "Same-day links, ids, and figures check out, but an unsupported NEET-cohort claim, a Quadra-whale rotation the poster did not make, and a Mine Cat/$BCAT fee-leader mixup keep it short of a clean desk brief.",
   "flags": [],
-  "avg_score": 3.87,
+  "avg_score": 3.83,
   "history": [
-    {
-      "date": "2026-11-25",
-      "score": 4,
-      "ts": "2026-11-25T00:44:32Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-25",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-25",
       "score": 4,
       "ts": "2026-12-25T17:30:29Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 3,
+      "ts": "2026-12-26T19:28:46Z",
       "harness": "grok"
     }
   ]

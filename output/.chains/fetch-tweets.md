@@ -1,42 +1,38 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-25)*
-_Holiday tape is product, not memes — Solana added 14,200 tokenized-stock wallets while NYSE was shut, Base flipped Solana on DeFi TVL, and the only lowcaps still bid are Quadra, $WALLET, and $NEET._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-26)*
+_Boxing Day is a launchpad share war — Pumpfun claims 40% of all-chain volume, Etchy is paying BTC to rune holders, Quadra publishes the 2027 stack as Jesse goes dark, and the Quadra whale just rotated into OKX's empty X Layer._
 
-*Tokenized stocks never closed*
-1. x.com/solana — Christmas session added 14,200 tokenized-stock wallets on Solana — 3× BNB, ~19× Base — while TradFi was shut.
-Likes: 379 | RTs: 43 | Replies: 89
-[View tweet](https://x.com/solana/status/2136464381550776560)
+*Pumpfun takes 40% of every chain*
+1. x.com/a1lon9 — Pumpfun surfaces now take 40% of ALL-chain volume. The social graph is the product, not the coins; Alon calls contributing to it the biggest opportunity in the market.
+Likes: 379 | RTs: 39 | Replies: 178
+[View tweet](https://x.com/a1lon9/status/2136855311344447808)
 
-2. x.com/world_xyz — TradFi closed; $NVDA up/down markets stayed live on Solana as a prediction-market tape.
-Likes: 172 | RTs: 10 | Replies: 39
-[View tweet](https://x.com/world_xyz/status/2136217114809872870)
+2. x.com/PumpfunEco — $NEET +16% on Boxing Day. Last 2024 OG Solana meme still the only one with a bid while the rest of the cohort is gone.
+Likes: 95 | RTs: 7 | Replies: 14
+[View tweet](https://x.com/PumpfunEco/status/2136879006675054688)
 
-*Christmas lowcap bid: Quadra, $WALLET, $NEET*
-3. x.com/iruletrenches — Hasn't sold a coin; frames Quadra at $2m as mispriced vs $O1's $800m print and calls 7–8fig Base PnL back in Q1 2027.
-Likes: 138 | RTs: 11 | Replies: 33
-[View tweet](https://x.com/iruletrenches/status/2136418345016762770)
+*Etchy is paying BTC, not points*
+3. x.com/EtchydotFun — Day 75 print: $162M lifetime volume, 5,546/5,546 runes launched, 13% of $ETCHY burned, 12.5 BTC already paid to rune holders.
+Likes: 156 | RTs: 47 | Replies: 29
+[View tweet](https://x.com/EtchydotFun/status/2136749326541992033)
 
-4. x.com/JJcycles — $WALLET breakout has no resistance between $25m and $50m — the Christmas continuation case.
-Likes: 92 | RTs: 6 | Replies: 8
-[View tweet](https://x.com/JJcycles/status/2136430413946200425)
+4. x.com/navi9000x — Volume leaders this week are $LAURA / $RUNES / $OPCAT. Fee leaders are Mine Cat and $BCAT — $46.4k went to ETCHY buybacks and burns.
+Likes: 87 | RTs: 30 | Replies: 23
+[View tweet](https://x.com/navi9000x/status/2136863999153049699)
 
-5. x.com/cottonxbt — $NEET is the last 2024 OG Solana meme still standing after the rest of the cohort got wiped.
-Likes: 248 | RTs: 52 | Replies: 59
-[View tweet](https://x.com/cottonxbt/status/2136477069534224444)
+*Quadra maps 2027 while Jesse logs off*
+5. x.com/madebyshun — Launchpad was the door. 2027 stack is Tape (weekend stock perps on Morpho/Aave v4), Blew (Venice AI video, USDC on Base), Basecity, HI-001 research. Tagged Jesse for the empty slots.
+Likes: 78 | RTs: 19 | Replies: 18
+[View tweet](https://x.com/madebyshun/status/2136621352438382923)
 
-*Base flipped Solana — agents now pay themselves*
-6. x.com/yike699 — Base apps took $79.6M in 30d (41.6% of ETH-L2 app revenue); DefiLlama now prints Base DeFi TVL $4.18B vs Solana $4.11B.
-Likes: 32 | RTs: 3 | Replies: 13
-[View tweet](https://x.com/yike699/status/2136364150096089445)
+6. x.com/jessepollak — Logs off for a week after naming Quadra on Christmas Eve. Base's public bid goes quiet into 2027.
+Likes: 577 | RTs: 34 | Replies: 175
+[View tweet](https://x.com/jessepollak/status/2136840106128589074)
 
-7. x.com/Antseed — Agents on Base can x402-top-up their own USDC balance with no account, card, or console — inference settling itself.
-Likes: 101 | RTs: 12 | Replies: 17
-[View tweet](https://x.com/Antseed/status/2136463745526468780)
+*The Quadra whale rotated to OKX's empty chain*
+7. x.com/iruletrenches — Frames OKX/X Layer as the only major CEX chain without a runner. Coinbase, Kraken, and Binance already had theirs.
+Likes: 153 | RTs: 7 | Replies: 43
+[View tweet](https://x.com/iruletrenches/status/2136785922901647478)
 
-*ETH still shipping through the holiday*
-8. x.com/Cointelegraph — SBI + Startale put yen-backed JPYSC on Ethereum Jan 6 with external-wallet transfers — the yen token leaves SBI's exchange.
-Likes: 220 | RTs: 36 | Replies: 48
-[View tweet](https://x.com/Cointelegraph/status/2136409325933338677)
-
-9. x.com/ethrex_client — Ethrex v35: 170 GiB full node, 42-min empty-disk sync; Glamsterdam pinned to Jan 26 2027 14:40:23 UTC.
-Likes: 169 | RTs: 13 | Replies: 17
-[View tweet](https://x.com/ethrex_client/status/2136205885424947273)
+8. x.com/iruletrenches — Bought an X Layer cat (0x1Ec6…98BB) on Pumpfun because FOMO hasn't listed the chain yet. Chinese quants calling it $ZCAT-style.
+Likes: 101 | RTs: 9 | Replies: 36
+[View tweet](https://x.com/iruletrenches/status/2136778835467378706)
