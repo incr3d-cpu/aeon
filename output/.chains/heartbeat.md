@@ -1,7 +1,12 @@
-I'll read the heartbeat skill and follow it.The selector is empty, so this is the ambient fleet check. I'll load memory, recent logs, and cron state first.Fleet state is present and skills have completed runs. Next I’ll check recent logs, issues, and open PRs.Four Dependabot PRs are still stalled, and that same finding was logged in the last 48 hours, so I will refresh the status page and skip the notification.🟡 WATCH. Notification skipped (dedup, last 48h).
+I'll run the ambient heartbeat: fleet health, then regenerate the public status page. First I'm loading memory, cron state, and the schedule.Fleet state is in. Next I’ll check recent logs, open PRs and issues, and the current status page.Four Dependabot PRs are still stalled, and that same finding is already in the last 48 hours of logs, so I will refresh the status page and skip a new notification.🟡 WATCH. The fleet is healthy, and four Dependabot PRs are still stalled. The notification was skipped because the same four were logged yesterday.
 
-🟡 STALLED: PR #6 (webhook deps), PR #7 (github-actions), PR #8 (mcp-server deps), PR #10 (dashboard deps) — quiet ~586–588h, last updated 2026-12-01. Same four PRs were logged 2026-12-25 10:57 UTC.
+P0 is clear. No skill is failed, stuck, or chronic. Heartbeat last succeeded 2026-12-26 08:36 UTC (~24h, inside the 36h self-check). `fetch-tweets` last succeeded 2026-12-26 19:28 UTC (~13h, inside 48h). Issue #5 (`health: fetch-tweets`) has no urgent label. Nothing in memory is flagged for follow-up.
 
-P0 is clear. No failed, stuck, or chronic skills. Heartbeat last succeeded 2026-12-25 10:58 UTC (~22h). No urgent issues. No flagged memory items. `fetch-tweets` last succeeded 2026-12-25 17:30 UTC (~15h, inside 2× its daily interval).
+Stalled more than 24h, quiet ~610–612h, last touched 2026-12-01:
 
-STATUS_PAGE=WATCH — wrote `docs/status.md`. Next scheduled run: fetch-tweets at 17:00 UTC.
+- PR #6 webhook deps
+- PR #7 github-actions
+- PR #8 mcp-server deps
+- PR #10 dashboard deps
+
+`docs/status.md` is regenerated. The next scheduled run is `fetch-tweets` at 17:00 UTC. No token report is on disk, so the page has no Token pulse section.
