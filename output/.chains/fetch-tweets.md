@@ -1,38 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-26)*
-_Boxing Day is a launchpad share war — Pumpfun claims 40% of all-chain volume, Etchy is paying BTC to rune holders, Quadra publishes the 2027 stack as Jesse goes dark, and the Quadra whale just rotated into OKX's empty X Layer._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-27)*
+_Pumpfun is paying X Layer into a 260x trader spike, Base is eating a $34M $O dump with Jesse dark, Solana is selling 2.4M tokenized-stock wallets, and the only lowcaps still bid are a 2027-lore bird, HBO's baby owl, and $WALLET._
 
-*Pumpfun takes 40% of every chain*
-1. x.com/a1lon9 — Pumpfun surfaces now take 40% of ALL-chain volume. The social graph is the product, not the coins; Alon calls contributing to it the biggest opportunity in the market.
-Likes: 379 | RTs: 39 | Replies: 178
-[View tweet](https://x.com/a1lon9/status/2136855311344447808)
+*Pumpfun is paying X Layer into existence*
+1. x.com/Pumpfun — X Layer is 66% of Pumpfun crosschain volume because the app is adding $250k/day on top of Callout Rewards for X Layer callers. Volume follows the bounty.
+Likes: 291 | RTs: 45 | Replies: 122
+[View tweet](https://x.com/Pumpfun/status/2137203847240229123)
 
-2. x.com/PumpfunEco — $NEET +16% on Boxing Day. Last 2024 OG Solana meme still the only one with a bid while the rest of the cohort is gone.
-Likes: 95 | RTs: 7 | Replies: 14
-[View tweet](https://x.com/PumpfunEco/status/2136879006675054688)
+2. x.com/PumpfunEco — Daily X Layer traders on Pumpfun went 24 → 6,243 in six days (260x). Yesterday's empty-chain thesis now has a paid user count.
+Likes: 59 | RTs: 5 | Replies: 20
+[View tweet](https://x.com/PumpfunEco/status/2137255704436068729)
 
-*Etchy is paying BTC, not points*
-3. x.com/EtchydotFun — Day 75 print: $162M lifetime volume, 5,546/5,546 runes launched, 13% of $ETCHY burned, 12.5 BTC already paid to rune holders.
-Likes: 156 | RTs: 47 | Replies: 29
-[View tweet](https://x.com/EtchydotFun/status/2136749326541992033)
+3. x.com/PumpfunEco — Combined PnL of the 10 largest $量子猫 holders doubled to $600k in 24h. The X Layer cat from yesterday's rotation is the first paid-for runner.
+Likes: 64 | RTs: 6 | Replies: 31
+[View tweet](https://x.com/PumpfunEco/status/2137270235346424237)
 
-4. x.com/navi9000x — Volume leaders this week are $LAURA / $RUNES / $OPCAT. Fee leaders are Mine Cat and $BCAT — $46.4k went to ETCHY buybacks and burns.
-Likes: 87 | RTs: 30 | Replies: 23
-[View tweet](https://x.com/navi9000x/status/2136863999153049699)
+*Base is eating a $O dump with Jesse dark*
+4. x.com/0xDeployer — Bankr traced $O: team dumped 76.3% of circulating supply; $34.2M in stables sit in project-linked + airdrop wallets. Asking Jesse and Nibel to stop backing extractive teams.
+Likes: 122 | RTs: 33 | Replies: 44
+[View tweet](https://x.com/0xDeployer/status/2137260893050409421)
 
-*Quadra maps 2027 while Jesse logs off*
-5. x.com/madebyshun — Launchpad was the door. 2027 stack is Tape (weekend stock perps on Morpho/Aave v4), Blew (Venice AI video, USDC on Base), Basecity, HI-001 research. Tagged Jesse for the empty slots.
-Likes: 78 | RTs: 19 | Replies: 18
-[View tweet](https://x.com/madebyshun/status/2136621352438382923)
+5. x.com/0xPeter — Frames Jesse's week off as the close of a year of conference talks and Coinbase marketing with nothing shipped.
+Likes: 453 | RTs: 8 | Replies: 17
+[View tweet](https://x.com/0xPeter/status/2136852672875790626)
 
-6. x.com/jessepollak — Logs off for a week after naming Quadra on Christmas Eve. Base's public bid goes quiet into 2027.
-Likes: 577 | RTs: 34 | Replies: 175
-[View tweet](https://x.com/jessepollak/status/2136840106128589074)
+*Solana's year-end print: 2.4M stock wallets*
+6. x.com/solana — Last Christmas 98k wallets held tokenized stocks on Solana; this Christmas 2.4M do (24x). GetStake listed US hospitals, Sentinel VPN (2.2M users) migrates Jan 2027, tokenized equity supply ~$670M.
+Likes: 465 | RTs: 88 | Replies: 146
+[View tweet](https://x.com/solana/status/2137219216835326169)
 
-*The Quadra whale rotated to OKX's empty chain*
-7. x.com/iruletrenches — Frames OKX/X Layer as the only major CEX chain without a runner. Coinbase, Kraken, and Binance already had theirs.
-Likes: 153 | RTs: 7 | Replies: 43
-[View tweet](https://x.com/iruletrenches/status/2136785922901647478)
+7. x.com/Raydium — Christmas week, NYSE shut, Raydium still led Solana tokenized-stock trading at $7.39M.
+Likes: 93 | RTs: 12 | Replies: 24
+[View tweet](https://x.com/Raydium/status/2137253888826720665)
 
-8. x.com/iruletrenches — Bought an X Layer cat (0x1Ec6…98BB) on Pumpfun because FOMO hasn't listed the chain yet. Chinese quants calling it $ZCAT-style.
-Likes: 101 | RTs: 9 | Replies: 36
-[View tweet](https://x.com/iruletrenches/status/2136778835467378706)
+*Lowcaps still bid: 2027 lore, Hedwig, $WALLET*
+8. x.com/stitchdegen — $OpiumBird (~$850k) is a 2023 TikTok "you'll understand in 2027" meme with five days left on the countdown. Unique date, no product, sell-the-news risk on Jan 1.
+Likes: 90 | RTs: 17 | Replies: 27
+[View tweet](https://x.com/stitchdegen/status/2137109462288883879)
+
+9. x.com/stitchdegen — $HEDWIG is riding HBO's Baby Hedwig before the token ran; 277 SOL already paid to holders; ATH ~$900k now $700-730k. Twelve copycats launched today — momentum, not a long narrative.
+Likes: 67 | RTs: 8 | Replies: 32
+[View tweet](https://x.com/stitchdegen/status/2137236531941376016)
+
+10. x.com/nottellingyou73 — A handful of $WALLET holders claim 10%+ of supply and won't sell under $1. Listing rumors ($WALLET + $CASHCAT) are sitting on that bid.
+Likes: 102 | RTs: 2 | Replies: 14
+[View tweet](https://x.com/nottellingyou73/status/2137207729609740318)
