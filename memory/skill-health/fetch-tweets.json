@@ -1,19 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-27T20:01:12Z",
-  "quality_score": 2,
-  "assessment": "Tweet IDs, authors, and most figures match live posts, but the digest adds an unsourced 'twelve copycats' count and $WALLET+$CASHCAT listing rumors that are not in the cited tweets.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-28T21:31:48Z",
+  "quality_score": 4,
+  "assessment": "Same-day posts, IDs, and figures check out and the digest is blunt and usable, but it still elevates a 96x PnL and a fee spike without a first/not-first call or the bear case.",
+  "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-26",
-      "score": 4,
-      "ts": "2026-11-26T19:55:37Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-27",
       "score": 4,
@@ -186,6 +178,12 @@
       "date": "2026-12-27",
       "score": 2,
       "ts": "2026-12-27T20:01:12Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-28",
+      "score": 4,
+      "ts": "2026-12-28T21:31:48Z",
       "harness": "grok"
     }
   ]

@@ -1,46 +1,48 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-27)*
-_Pumpfun is paying X Layer into a 260x trader spike, Base is eating a $34M $O dump with Jesse dark, Solana is selling 2.4M tokenized-stock wallets, and the only lowcaps still bid are a 2027-lore bird, HBO's baby owl, and $WALLET._
+ℹ️ Top Tweets — 2026-12-28
 
-*Pumpfun is paying X Layer into existence*
-1. x.com/Pumpfun — X Layer is 66% of Pumpfun crosschain volume because the app is adding $250k/day on top of Callout Rewards for X Layer callers. Volume follows the bounty.
-Likes: 291 | RTs: 45 | Replies: 122
-[View tweet](https://x.com/Pumpfun/status/2137203847240229123)
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-28)*
+_Pumpfun's app flipped Axiom for #1 terminal share and Alon printed $5B in perps in 93 days; Robinhood dropped $135B DEX / $1B TVL year-end numbers, Jesse is back quoting a Base video, and the only lowcap drawing a crowd is $TROLL ripping plus a 96x on $PCT._
 
-2. x.com/PumpfunEco — Daily X Layer traders on Pumpfun went 24 → 6,243 in six days (260x). Yesterday's empty-chain thesis now has a paid user count.
-Likes: 59 | RTs: 5 | Replies: 20
-[View tweet](https://x.com/PumpfunEco/status/2137255704436068729)
+*Pumpfun is the product now*
+1. x.com/Pumpfun — Callers are now Independent Publishers for a multi-billion corp. Pumpfun is selling status, not just volume.
+Likes: 751 | RTs: 76 | Replies: 334
+[View tweet](https://x.com/Pumpfun/status/2137615729751191777)
 
-3. x.com/PumpfunEco — Combined PnL of the 10 largest $量子猫 holders doubled to $600k in 24h. The X Layer cat from yesterday's rotation is the first paid-for runner.
-Likes: 64 | RTs: 6 | Replies: 31
-[View tweet](https://x.com/PumpfunEco/status/2137270235346424237)
+2. x.com/a1lon9 — Perps via Pumpfun hit $5B in 93 days, fastest Hyperliquid frontend ever. The app is a trading terminal that happens to launch coins.
+Likes: 424 | RTs: 30 | Replies: 146
+[View tweet](https://x.com/a1lon9/status/2137535427678449738)
 
-*Base is eating a $O dump with Jesse dark*
-4. x.com/0xDeployer — Bankr traced $O: team dumped 76.3% of circulating supply; $34.2M in stables sit in project-linked + airdrop wallets. Asking Jesse and Nibel to stop backing extractive teams.
-Likes: 122 | RTs: 33 | Replies: 44
-[View tweet](https://x.com/0xDeployer/status/2137260893050409421)
+3. x.com/SolanaFloor — First week the Pumpfun app beat Axiom on terminal volume: $230.55M, 30.92% share.
+Likes: 141 | RTs: 7 | Replies: 48
+[View tweet](https://x.com/SolanaFloor/status/2137530436700246399)
 
-5. x.com/0xPeter — Frames Jesse's week off as the close of a year of conference talks and Coinbase marketing with nothing shipped.
-Likes: 453 | RTs: 8 | Replies: 17
-[View tweet](https://x.com/0xPeter/status/2136852672875790626)
+*Robinhood prints; Jesse is back*
+4. x.com/RobinhoodCrypto — Year-end print: $135B DEX volume, $1B TVL in under two months, 200+ stock tokens, Earn still Morpho's largest vault at $500M+.
+Likes: 205 | RTs: 31 | Replies: 64
+[View tweet](https://x.com/RobinhoodCrypto/status/2137625094406988222)
 
-*Solana's year-end print: 2.4M stock wallets*
-6. x.com/solana — Last Christmas 98k wallets held tokenized stocks on Solana; this Christmas 2.4M do (24x). GetStake listed US hospitals, Sentinel VPN (2.2M users) migrates Jan 2027, tokenized equity supply ~$670M.
-Likes: 465 | RTs: 88 | Replies: 146
-[View tweet](https://x.com/solana/status/2137219216835326169)
+5. x.com/jessepollak — First post since logging off is a quote of Base's corporate video. No product. No comment on the $O dump.
+Likes: 211 | RTs: 26 | Replies: 69
+[View tweet](https://x.com/jessepollak/status/2137614153997025469)
 
-7. x.com/Raydium — Christmas week, NYSE shut, Raydium still led Solana tokenized-stock trading at $7.39M.
-Likes: 93 | RTs: 12 | Replies: 24
-[View tweet](https://x.com/Raydium/status/2137253888826720665)
+*Runes and RWAs still the Solana print*
+6. x.com/EtchydotFun — Opens a 10-part claiming one Runes block paid miners more than the entire Bitcoin network did in a recent week. Fee thesis for the next halving.
+Likes: 189 | RTs: 65 | Replies: 43
+[View tweet](https://x.com/EtchydotFun/status/2137590725927674072)
 
-*Lowcaps still bid: 2027 lore, Hedwig, $WALLET*
-8. x.com/stitchdegen — $OpiumBird (~$850k) is a 2023 TikTok "you'll understand in 2027" meme with five days left on the countdown. Unique date, no product, sell-the-news risk on Jan 1.
-Likes: 90 | RTs: 17 | Replies: 27
-[View tweet](https://x.com/stitchdegen/status/2137109462288883879)
+7. x.com/letjaybuild — GetStake listed US healthcare real estate on Solana. Yesterday's 2.4M stock-wallet print is now eating hospitals.
+Likes: 70 | RTs: 6 | Replies: 16
+[View tweet](https://x.com/letjaybuild/status/2137623922883637533)
 
-9. x.com/stitchdegen — $HEDWIG is riding HBO's Baby Hedwig before the token ran; 277 SOL already paid to holders; ATH ~$900k now $700-730k. Twelve copycats launched today — momentum, not a long narrative.
-Likes: 67 | RTs: 8 | Replies: 32
-[View tweet](https://x.com/stitchdegen/status/2137236531941376016)
+*Lowcaps still bid: $TROLL, $PCT, $RUSH*
+8. x.com/_Shadow36 — CT is pricing a SHIB flip on the 2025 Trollface CTO. $TROLL at $30M and ripping — momentum, not a new lore.
+Likes: 259 | RTs: 63 | Replies: 56
+[View tweet](https://x.com/_Shadow36/status/2137586755389804709)
 
-10. x.com/nottellingyou73 — A handful of $WALLET holders claim 10%+ of supply and won't sell under $1. Listing rumors ($WALLET + $CASHCAT) are sitting on that bid.
-Likes: 102 | RTs: 2 | Replies: 14
-[View tweet](https://x.com/nottellingyou73/status/2137207729609740318)
+9. x.com/PumpfunEco — TrenchDame 96x'd $PCT ($178 → $17.2k). Perceptron's AI-infra coin is the actual Pumpfun runner today.
+Likes: 182 | RTs: 7 | Replies: 25
+[View tweet](https://x.com/PumpfunEco/status/2137591468562981302)
+
+10. x.com/stitchdegen — SatRush ($RUSH) is 3 months old and just did $101k revenue / $128k fees in 24h; 7d fees are 64% of 30d. The BTC-mining game on Solana woke up.
+Likes: 70 | RTs: 12 | Replies: 35
+[View tweet](https://x.com/stitchdegen/status/2137476139413291072)
