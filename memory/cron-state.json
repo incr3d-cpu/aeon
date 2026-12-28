@@ -30,8 +30,8 @@
     "last_dispatch": "2026-12-28T11:10:44Z"
   },
   "fetch-tweets": {
-    "last_dispatch": "2026-12-27T19:58:04Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-28T21:28:17Z",
+    "last_status": "dispatched",
     "last_success": "2026-12-27T20:01:14Z",
     "total_runs": 80,
     "total_successes": 80,
