@@ -1,48 +1,46 @@
-ℹ️ Top Tweets — 2026-12-28
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-29)*
+_Pumpfun shipped Live Activities on the phone app; Base/Jesse/RH are selling tokenized stocks into 2027 as a US judge blocks Coinbase and Kalshi stock perps; $PILLY is the new sub-$1M Pumpfun-native and $MAX (Pope dog) is already catching a Vatican fact-check._
 
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-28)*
-_Pumpfun's app flipped Axiom for #1 terminal share and Alon printed $5B in perps in 93 days; Robinhood dropped $135B DEX / $1B TVL year-end numbers, Jesse is back quoting a Base video, and the only lowcap drawing a crowd is $TROLL ripping plus a 96x on $PCT._
+*Phone app is the product*
+1. x.com/a1lon9 — iOS Live Activities so you watch positions without opening the app. Pumpfun is competing as a phone terminal, not a launchpad tweet.
+Likes: 897 | RTs: 92 | Replies: 374
+[View tweet](https://x.com/a1lon9/status/2137949451079885148)
 
-*Pumpfun is the product now*
-1. x.com/Pumpfun — Callers are now Independent Publishers for a multi-billion corp. Pumpfun is selling status, not just volume.
-Likes: 751 | RTs: 76 | Replies: 334
-[View tweet](https://x.com/Pumpfun/status/2137615729751191777)
+2. x.com/stitchdegen — Follow-up print: Quantum Cat ran ~$1-2M → ~$5M while X Layer DEX volume went $8-10M → $50M/day on Pumpfun's $250k/day pot. The bounty is still buying the chain.
+Likes: 87 | RTs: 10 | Replies: 44
+[View tweet](https://x.com/stitchdegen/status/2137903022915338398)
 
-2. x.com/a1lon9 — Perps via Pumpfun hit $5B in 93 days, fastest Hyperliquid frontend ever. The app is a trading terminal that happens to launch coins.
-Likes: 424 | RTs: 30 | Replies: 146
-[View tweet](https://x.com/a1lon9/status/2137535427678449738)
+*Tokenized stocks meet a judge*
+3. x.com/WatcherGuru — A federal judge blocked Coinbase and Kalshi stock perps weeks after launch. First real legal hit on the tokenized-equity tape Base and RH are pitching.
+Likes: 878 | RTs: 90 | Replies: 118
+[View tweet](https://x.com/WatcherGuru/status/2137975751685332999)
 
-3. x.com/SolanaFloor — First week the Pumpfun app beat Axiom on terminal volume: $230.55M, 30.92% share.
-Likes: 141 | RTs: 7 | Replies: 48
-[View tweet](https://x.com/SolanaFloor/status/2137530436700246399)
+4. x.com/jessepollak — Quotes Base's year-end video: 2027 tokenized stocks will make 2026 a rounding error. Product-adjacent post, still no comment on the $O dump.
+Likes: 193 | RTs: 22 | Replies: 78
+[View tweet](https://x.com/jessepollak/status/2137967622679314539)
 
-*Robinhood prints; Jesse is back*
-4. x.com/RobinhoodCrypto — Year-end print: $135B DEX volume, $1B TVL in under two months, 200+ stock tokens, Earn still Morpho's largest vault at $500M+.
-Likes: 205 | RTs: 31 | Replies: 64
-[View tweet](https://x.com/RobinhoodCrypto/status/2137625094406988222)
+5. x.com/RobinhoodCrypto — Stock Tokens framed as live across 120+ countries. Distribution claim, not a TVL print.
+Likes: 159 | RTs: 20 | Replies: 43
+[View tweet](https://x.com/RobinhoodCrypto/status/2137954074444419546)
 
-5. x.com/jessepollak — First post since logging off is a quote of Base's corporate video. No product. No comment on the $O dump.
-Likes: 211 | RTs: 26 | Replies: 69
-[View tweet](https://x.com/jessepollak/status/2137614153997025469)
+*Quantum dates on the calendar*
+6. x.com/WatcherGuru — Zcash fully quantum-resistant by end of January. Privacy coin with a date, while Solana is still on a Feb 2027 mainnet roadmap.
+Likes: 2125 | RTs: 247 | Replies: 239
+[View tweet](https://x.com/WatcherGuru/status/2137939600362639554)
 
-*Runes and RWAs still the Solana print*
-6. x.com/EtchydotFun — Opens a 10-part claiming one Runes block paid miners more than the entire Bitcoin network did in a recent week. Fee thesis for the next halving.
-Likes: 189 | RTs: 65 | Replies: 43
-[View tweet](https://x.com/EtchydotFun/status/2137590725927674072)
+7. x.com/solana — Post-quantum transactions already live on testnet; Jacob Creech maps mainnet to February 2027 and ties performance to the security story.
+Likes: 205 | RTs: 29 | Replies: 67
+[View tweet](https://x.com/solana/status/2137977124237492612)
 
-7. x.com/letjaybuild — GetStake listed US healthcare real estate on Solana. Yesterday's 2.4M stock-wallet print is now eating hospitals.
-Likes: 70 | RTs: 6 | Replies: 16
-[View tweet](https://x.com/letjaybuild/status/2137623922883637533)
+*$PILLY bid, $MAX leaking*
+8. x.com/cottonxbt — $PILLY under $1M, called as pumpfun-native as it gets. Fresh sub-million name replacing yesterday's $PCT/$RUSH.
+Likes: 181 | RTs: 47 | Replies: 50
+[View tweet](https://x.com/cottonxbt/status/2137938743847796799)
 
-*Lowcaps still bid: $TROLL, $PCT, $RUSH*
-8. x.com/_Shadow36 — CT is pricing a SHIB flip on the 2025 Trollface CTO. $TROLL at $30M and ripping — momentum, not a new lore.
-Likes: 259 | RTs: 63 | Replies: 56
-[View tweet](https://x.com/_Shadow36/status/2137586755389804709)
+9. x.com/dippy_eth — Vatican press office: the Chow Chow is the nuns' dog, not the Pope's. Ticker is "Pope Leo XIV Dog" and cannot be renamed — sold, basically flat.
+Likes: 227 | RTs: 16 | Replies: 28
+[View tweet](https://x.com/dippy_eth/status/2137603067122004465)
 
-9. x.com/PumpfunEco — TrenchDame 96x'd $PCT ($178 → $17.2k). Perceptron's AI-infra coin is the actual Pumpfun runner today.
-Likes: 182 | RTs: 7 | Replies: 25
-[View tweet](https://x.com/PumpfunEco/status/2137591468562981302)
-
-10. x.com/stitchdegen — SatRush ($RUSH) is 3 months old and just did $101k revenue / $128k fees in 24h; 7d fees are 64% of 30d. The BTC-mining game on Solana woke up.
-Likes: 70 | RTs: 12 | Replies: 35
-[View tweet](https://x.com/stitchdegen/status/2137476139413291072)
+10. x.com/stitchdegen — $MAX deployer tagged to 8,187 prior tokens with 0% survival; bought 18.1% at launch and dumped in ~2 seconds. Narrative stronger than the chain.
+Likes: 43 | RTs: 8 | Replies: 22
+[View tweet](https://x.com/stitchdegen/status/2137938557184643502)

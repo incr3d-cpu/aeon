@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-28T21:31:48Z",
+  "last_analyzed": "2026-12-29T19:16:04Z",
   "quality_score": 4,
-  "assessment": "Same-day posts, IDs, and figures check out and the digest is blunt and usable, but it still elevates a 96x PnL and a fee spike without a first/not-first call or the bear case.",
+  "assessment": "Verified same-day digest: real tweet IDs, handles, and near-live engagement, grouped into tradable narratives with a blunt $MAX deployer warning that fits the desk.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-27",
-      "score": 4,
-      "ts": "2026-11-27T19:57:57Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-28",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-28",
       "score": 4,
       "ts": "2026-12-28T21:31:48Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-29",
+      "score": 4,
+      "ts": "2026-12-29T19:16:04Z",
       "harness": "grok"
     }
   ]
