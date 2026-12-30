@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-29)*
-_Pumpfun shipped Live Activities on the phone app; Base/Jesse/RH are selling tokenized stocks into 2027 as a US judge blocks Coinbase and Kalshi stock perps; $PILLY is the new sub-$1M Pumpfun-native and $MAX (Pope dog) is already catching a Vatican fact-check._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-30)*
+_Pumpfun is paying callers and wiring X Layer into the phone app; $MAX is still bid after yesterday's Vatican leak; ETH is patching quantum while Starknet plans its own L1; Coinbase lost $87M on a Solana deposit bug as 21Shares winds down US staking ETFs._
 
-*Phone app is the product*
-1. x.com/a1lon9 — iOS Live Activities so you watch positions without opening the app. Pumpfun is competing as a phone terminal, not a launchpad tweet.
-Likes: 897 | RTs: 92 | Replies: 374
-[View tweet](https://x.com/a1lon9/status/2137949451079885148)
+*Callout flywheel is the product*
+1. x.com/a1lon9 — 500k referral signups in 4 months; platform fees go to callers and referrers, not the treasury. Pumpfun is buying a social graph.
+Likes: 594 | RTs: 50 | Replies: 216
+[View tweet](https://x.com/a1lon9/status/2137992544529105198)
 
-2. x.com/stitchdegen — Follow-up print: Quantum Cat ran ~$1-2M → ~$5M while X Layer DEX volume went $8-10M → $50M/day on Pumpfun's $250k/day pot. The bounty is still buying the chain.
-Likes: 87 | RTs: 10 | Replies: 44
-[View tweet](https://x.com/stitchdegen/status/2137903022915338398)
+2. x.com/coingecko — $PUMP +9.5% on the day they added $250k/day in X Layer callout spend. The token is pricing the bounty.
+Likes: 468 | RTs: 32 | Replies: 49
+[View tweet](https://x.com/coingecko/status/2137787410276569258)
 
-*Tokenized stocks meet a judge*
-3. x.com/WatcherGuru — A federal judge blocked Coinbase and Kalshi stock perps weeks after launch. First real legal hit on the tokenized-equity tape Base and RH are pitching.
-Likes: 878 | RTs: 90 | Replies: 118
-[View tweet](https://x.com/WatcherGuru/status/2137975751685332999)
+3. x.com/Pumpfun — Vect.fun pre-bond tokens now trade on the Pumpfun app before graduation. X Layer is being pulled into the phone terminal.
+Likes: 259 | RTs: 28 | Replies: 77
+[View tweet](https://x.com/Pumpfun/status/2138017619936743481)
 
-4. x.com/jessepollak — Quotes Base's year-end video: 2027 tokenized stocks will make 2026 a rounding error. Product-adjacent post, still no comment on the $O dump.
-Likes: 193 | RTs: 22 | Replies: 78
-[View tweet](https://x.com/jessepollak/status/2137967622679314539)
+*$MAX still bid after the leak*
+4. x.com/PumpfunEco — wirelyss $2.2k → $110k (50x) on $Max two days in. The Pope-dog print is still paying after yesterday's Vatican fact-check.
+Likes: 204 | RTs: 23 | Replies: 26
+[View tweet](https://x.com/PumpfunEco/status/2138277308095930723)
 
-5. x.com/RobinhoodCrypto — Stock Tokens framed as live across 120+ countries. Distribution claim, not a TVL print.
-Likes: 159 | RTs: 20 | Replies: 43
-[View tweet](https://x.com/RobinhoodCrypto/status/2137954074444419546)
+5. x.com/stitchdegen — Reuters/BBC/Guardian now covering Max; top-20 supply 39%→34%, linked clusters still holding. He flipped from yesterday's leak research to more bullish than yesterday.
+Likes: 89 | RTs: 13 | Replies: 36
+[View tweet](https://x.com/stitchdegen/status/2138172799672082582)
 
-*Quantum dates on the calendar*
-6. x.com/WatcherGuru — Zcash fully quantum-resistant by end of January. Privacy coin with a date, while Solana is still on a Feb 2027 mainnet roadmap.
-Likes: 2125 | RTs: 247 | Replies: 239
-[View tweet](https://x.com/WatcherGuru/status/2137939600362639554)
+*Quantum: ETH patches, Starknet leaves*
+6. x.com/VitalikButerin — Alpha EVM verifiers for post-quantum signatures (EIP-8141); wants 20-40k gas via EIP-8288 in ~6 months. ETH is racing the quantum calendar.
+Likes: 561 | RTs: 71 | Replies: 75
+[View tweet](https://x.com/VitalikButerin/status/2138306835966754872)
 
-7. x.com/solana — Post-quantum transactions already live on testnet; Jacob Creech maps mainnet to February 2027 and ties performance to the security story.
-Likes: 205 | RTs: 29 | Replies: 67
-[View tweet](https://x.com/solana/status/2137977124237492612)
+7. x.com/Starknet — Own quantum-resistant L1 (testnet mid-Jan, mainnet Q1 2027), arguing it will be safer than ETH even after ETH's PQ roadmap. $STRK is the trade.
+Likes: 429 | RTs: 84 | Replies: 46
+[View tweet](https://x.com/Starknet/status/2137898072655180110)
 
-*$PILLY bid, $MAX leaking*
-8. x.com/cottonxbt — $PILLY under $1M, called as pumpfun-native as it gets. Fresh sub-million name replacing yesterday's $PCT/$RUSH.
-Likes: 181 | RTs: 47 | Replies: 50
-[View tweet](https://x.com/cottonxbt/status/2137938743847796799)
+*CEX bruise, tokenization still selling 2027*
+8. x.com/WatcherGuru — Coinbase says hackers took $87M of Coinbase's own funds via a Solana deposit-system bug. CEX infra, not a chain halt — still the day's loudest Solana headline.
+Likes: 3579 | RTs: 399 | Replies: 329
+[View tweet](https://x.com/WatcherGuru/status/2138306745730834499)
 
-9. x.com/dippy_eth — Vatican press office: the Chow Chow is the nuns' dog, not the Pope's. Ticker is "Pope Leo XIV Dog" and cannot be renamed — sold, basically flat.
-Likes: 227 | RTs: 16 | Replies: 28
-[View tweet](https://x.com/dippy_eth/status/2137603067122004465)
+9. x.com/Cointelegraph — 21Shares shutting US ETH staking (TETH), SOL staking (TSOL) and DOGE (TDOG) ETFs. Last trade Jan 28.
+Likes: 224 | RTs: 25 | Replies: 68
+[View tweet](https://x.com/Cointelegraph/status/2138108002280329494)
 
-10. x.com/stitchdegen — $MAX deployer tagged to 8,187 prior tokens with 0% survival; bought 18.1% at launch and dumped in ~2 seconds. Narrative stronger than the chain.
-Likes: 43 | RTs: 8 | Replies: 22
-[View tweet](https://x.com/stitchdegen/status/2137938557184643502)
+10. x.com/jessepollak — Year-end: 2026 was Base as the blockchain for global finance; still work to do, fired up for 2027. Product-adjacent recap, still no comment on the $O dump.
+Likes: 217 | RTs: 32 | Replies: 105
+[View tweet](https://x.com/jessepollak/status/2138335995552469162)

@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-29T19:16:04Z",
+  "last_analyzed": "2026-12-30T21:12:53Z",
   "quality_score": 4,
-  "assessment": "Verified same-day digest: real tweet IDs, handles, and near-live engagement, grouped into tradable narratives with a blunt $MAX deployer warning that fits the desk.",
+  "assessment": "Verified Dec 30 digest: cited posts, figures, and engagement match live X, and the lead items (Pumpfun callout flywheel, $MAX holder update) match the lowcap desk; trade calls stay thin.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-28",
-      "score": 4,
-      "ts": "2026-11-28T18:27:03Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-11-29",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-29",
       "score": 4,
       "ts": "2026-12-29T19:16:04Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-30",
+      "score": 4,
+      "ts": "2026-12-30T21:12:53Z",
       "harness": "grok"
     }
   ]
