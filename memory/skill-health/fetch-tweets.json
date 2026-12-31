@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-30T21:12:53Z",
+  "last_analyzed": "2026-12-31T22:15:40Z",
   "quality_score": 4,
-  "assessment": "Verified Dec 30 digest: cited posts, figures, and engagement match live X, and the lead items (Pumpfun callout flywheel, $MAX holder update) match the lowcap desk; trade calls stay thin.",
+  "assessment": "Same-day digest matches the cited posts (ids, engagement, SOL -52%, BTC under $50k, ANT -7.3%, Pumpfun and LeanBoy details) and gives the desk a blunt, usable tape read.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-11-29",
-      "score": 4,
-      "ts": "2026-11-29T21:04:16Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-12-01",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-30",
       "score": 4,
       "ts": "2026-12-30T21:12:53Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2026-12-31",
+      "score": 4,
+      "ts": "2026-12-31T22:15:40Z",
       "harness": "grok"
     }
   ]
