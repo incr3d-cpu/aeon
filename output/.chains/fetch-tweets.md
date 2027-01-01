@@ -1,46 +1,46 @@
-*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2026-12-31)*
-_Pumpfun closed 2026 as the onchain venue while SOL printed -52% and BTC slipped back under $50k; Base and RH are still selling tokenized stocks as $ANT dumps 7% into NYE._
+*Top Tweets — Crypto lowcap solana/base/robinhood/ethereum hot trending topics and current narrative of the day (2027-01-01)*
+_Callout money is moving from memes into NFL predictions; ETH stood up a post-quantum devnet; BTC opened 2027 at $49k while SIR's agent-airdrop is the Solana lowcap of the day._
 
-*Pumpfun year-end vs SOL extraction*
-1. x.com/a1lon9 — Crosschain didn't exist here in January; by December Pumpfun is #1 social crosschain, a #1 Polymarket frontend, $58m paid to callers, and every buyback burned (>$500m).
-Likes: 899 | RTs: 104 | Replies: 350
-[View tweet](https://x.com/a1lon9/status/2138708207497290022)
+*Callouts leave memes for NFL*
+1. x.com/Pumpfun — $250k NFL Sunday Party: predict 12 games in the Pumpfun app via Polymarket, earn when people tail your callout.
+Likes: 127 | RTs: 18 | Replies: 64
+[View tweet](https://x.com/Pumpfun/status/2139053863860883688)
 
-2. x.com/Pumpfun — $700M paid out via launchpad and app rewards, 700k first trades on the app, $5B perps in 11 weeks. The wrap is user-payout numbers, not launchpad volume.
-Likes: 723 | RTs: 104 | Replies: 265
-[View tweet](https://x.com/Pumpfun/status/2138678045624143884)
+2. x.com/cozypront — 11 days of callout rewards printed $12,675 (~$1k/day). The flywheel is still paying after the year-end wrap.
+Likes: 125 | RTs: 31 | Replies: 97
+[View tweet](https://x.com/cozypront/status/2139043634515206584)
 
-3. x.com/The__Solstice — Die-hard SOL account: Pumpfun dumps ~$100m SOL/month on top of $30m+ daily inflation, foundation not intervening, no new highs. The venue winning is the chain's extraction story.
-Likes: 138 | RTs: 8 | Replies: 54
-[View tweet](https://x.com/The__Solstice/status/2138740675860431224)
+*ETH PQ network is running*
+3. x.com/terencechain — orb-devnet-2 is live and finalizing: 200 nodes, 45,216 validators, 200M gas, ramping 160→640 votes/slot with delayed proposals.
+Likes: 127 | RTs: 18 | Replies: 8
+[View tweet](https://x.com/terencechain/status/2139026680320819482)
 
-*Majors close 2026 in the red*
-4. x.com/cryptorover — BTC under $50k, ETH near $1,600, $60m longs flushed in an hour. NYE tape is a liquidation, not a rally.
-Likes: 1035 | RTs: 58 | Replies: 101
-[View tweet](https://x.com/cryptorover/status/2138666225391817008)
+4. x.com/criptopaul — Calling post-quantum the main 2027/28 narrative, same framing he used on $SOL at $10.
+Likes: 221 | RTs: 10 | Replies: 17
+[View tweet](https://x.com/criptopaul/status/2139005036441317666)
 
-5. x.com/WatcherGuru — 2026 scoreboard: SOL -52%, ETH -47%, BTC -44%. Only HYPE (+179%) and Zcash (+101%) green among the names they listed.
-Likes: 395 | RTs: 57 | Replies: 72
-[View tweet](https://x.com/WatcherGuru/status/2138756588022161788)
+*$49k open, Strategy underwater, CLARITY dead*
+5. x.com/WatcherGuru — BTC New Year's Day print: $49,100. Was $93,500 on NYD 2025 and $87,500 on NYD 2026.
+Likes: 3352 | RTs: 351 | Replies: 330
+[View tweet](https://x.com/WatcherGuru/status/2138875129400864815)
 
-*Tokenized stocks are the NYE pitch*
-6. x.com/base — December ship list is stocks-as-DeFi: Aave taking 7 tokenized stocks as USDC collateral, glider iShares ETFs, tuyo AI stock trading. 2027 pitch is stocks-as-money-lego.
-Likes: 490 | RTs: 93 | Replies: 174
-[View tweet](https://x.com/base/status/2138579970033098919)
+6. x.com/Cointelegraph — Strategy bought 182,500 BTC in 2026 at a $75,340 average. Spot is ~$49k.
+Likes: 175 | RTs: 22 | Replies: 58
+[View tweet](https://x.com/Cointelegraph/status/2139044116449079657)
 
-7. x.com/WatcherGuru — Anthropic $ANT -7.3%, back under $2T mcap on NYE. That's the pair behind Base/RH AI-cat memes dumping into the close.
-Likes: 3614 | RTs: 303 | Replies: 296
-[View tweet](https://x.com/WatcherGuru/status/2138681651781878159)
+7. x.com/cryptorover — CLARITY died with this Senate. Democrats take House and Senate Jan 3; next 48h is holiday-thin tape into a regime change.
+Likes: 428 | RTs: 34 | Replies: 52
+[View tweet](https://x.com/cryptorover/status/2139017553678573822)
 
-8. x.com/base — Official account joking they'll wait for the right moment at the house party to bring up tokenized stocks. The 2027 bit is still the product.
-Likes: 209 | RTs: 34 | Replies: 75
-[View tweet](https://x.com/base/status/2138698136432611636)
+*Lowcaps: SIR infections, RH 90% off*
+8. x.com/stitchdegen — SIR infections 70k→224k in 24h, 2.22% conversion, 331 SOL in buybacks. Early clusters dumped ~75% and the token still held $900k.
+Likes: 45 | RTs: 4 | Replies: 12
+[View tweet](https://x.com/stitchdegen/status/2138899230630850912)
 
-*Toly-quantum lowcap + a 33x print*
-9. x.com/stitchdegen — Hours-old LeanBoy (PQ Game Boy wallet, ML-DSA-44) at $400-530k MC / $3M vol with Toly in the replies. Browser mainnet is live; hardware isn't. He doesn't see $1M on Toly attention alone.
-Likes: 47 | RTs: 5 | Replies: 19
-[View tweet](https://x.com/stitchdegen/status/2138725191014617573)
+9. x.com/RealAlexBob — First day of 2027: most RH tokens still 90%+ off ATH. Survivors he names: $PONS, $CASHCAT, $AI, $ORBIO, $INDEX.
+Likes: 27 | RTs: 2 | Replies: 17
+[View tweet](https://x.com/RealAlexBob/status/2139011156819714086)
 
-10. x.com/PumpfunEco — _icesol $540 → $18k (33x) on $Snape from a $31k MC; token +102% on the day. Fresh Pumpfun runner while majors dump.
-Likes: 93 | RTs: 3 | Replies: 14
-[View tweet](https://x.com/PumpfunEco/status/2138688542398124055)
+10. x.com/0x99Gohan — 63% of Robinhood Stock Token volume in November was outside US hours; Uniswap did $119.5B on RH including $18.8B in stock tokens.
+Likes: 31 | RTs: 3 | Replies: 34
+[View tweet](https://x.com/0x99Gohan/status/2139003397567312235)

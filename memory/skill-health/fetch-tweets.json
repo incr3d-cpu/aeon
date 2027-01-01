@@ -1,17 +1,11 @@
 {
   "skill": "fetch-tweets",
-  "last_analyzed": "2026-12-31T22:15:40Z",
+  "last_analyzed": "2027-01-01T18:17:24Z",
   "quality_score": 4,
-  "assessment": "Same-day digest matches the cited posts (ids, engagement, SOL -52%, BTC under $50k, ANT -7.3%, Pumpfun and LeanBoy details) and gives the desk a blunt, usable tape read.",
+  "assessment": "Verified, linked digest with near-live engagement and usable SIR, Robinhood, and macro specifics; a few paraphrases overstate the SIR hold and swap criptopaul's AI analogy for a SOL-at-$10 callback.",
   "flags": [],
   "avg_score": 3.77,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 4,
-      "ts": "2026-12-01T01:54:22Z",
-      "harness": "grok"
-    },
     {
       "date": "2026-12-01",
       "score": 5,
@@ -184,6 +178,12 @@
       "date": "2026-12-31",
       "score": 4,
       "ts": "2026-12-31T22:15:40Z",
+      "harness": "grok"
+    },
+    {
+      "date": "2027-01-01",
+      "score": 4,
+      "ts": "2027-01-01T18:17:24Z",
       "harness": "grok"
     }
   ]
