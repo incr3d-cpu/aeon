@@ -20,14 +20,14 @@
     "last_quality_score": 4
   },
   "heartbeat": {
-    "last_status": "success",
+    "last_status": "dispatched",
     "last_success": "2027-01-01T10:16:47Z",
     "total_runs": 86,
     "total_successes": 86,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1,
-    "last_dispatch": "2027-01-01T10:14:30Z"
+    "last_dispatch": "2027-01-02T10:47:58Z"
   },
   "fetch-tweets": {
     "last_dispatch": "2027-01-01T18:12:57Z",
